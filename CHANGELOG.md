@@ -3,6 +3,13 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.4.0 - make authorization precede even a first attempt without output
+
+C3 and H3 require dated registration and authorization before an official
+attempt can begin. An interruption before the first response cannot
+extend the registration window. The C06 crosswalk now points directly
+to the editor's disclosure duties in H6.4.
+
 ## 0.4.0 - resolve accuracy scoring when a common item lacks a defensible key
 
 A missing key leaves every due round on that item unscored, even when

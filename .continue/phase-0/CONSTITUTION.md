@@ -1,6 +1,6 @@
 # Constituição do SHVIA Benchmark
 
-> **Status:** `PROPOSED` · Minuta em português do Brasil · 27/12/2026 · Revisão `0.2.0-C2` · Etapa 0.4
+> **Status:** `PROPOSED` · Minuta em português do Brasil · 27/12/2026 · Revisão `0.4.0-C3` · Etapa 0.4
 >
 > Sem vigência. A consolidação ainda depende de auditoria independente e deliberação humana. A publicação da versão do repositório não aprova nenhum artigo.
 
@@ -27,6 +27,7 @@
 |---|---|---|
 | `0.1.0-C1` | 27/12/2026 | Proposta inicial para leitura conjunta com o Scientific Handbook `0.1.0-H1`. Nenhum parecer ou voto de aprovação registrado nesta edição. |
 | `0.2.0-C2` | 27/12/2026 | Consolidação com o Scientific Handbook `0.2.0-H2`. Esclarece impedimentos, validade da classificação e acesso à contestação. D1–D4 continuam abertas. |
+| `0.4.0-C3` | 27/12/2026 | Reabertura da 0.4 com o Scientific Handbook `0.4.0-H3`. C04 explicita a anterioridade mesmo sem resposta. D1–D4 permanecem abertas. |
 
 ## Preâmbulo
 
@@ -67,7 +68,7 @@ O titular aplica uma ordem de designação e substituição definida antes do ca
 
 ## C04. Protocolo e integridade
 
-O **autor** registra antes da coleta o desenho, os critérios comuns aos comparados, o plano de análise e de encerramento, bem como as versões aplicáveis. O **revisor independente** avalia se a pergunta pode ser respondida. O **editor científico** registra a decisão antes da primeira observação oficial. Toda tentativa conserva identidade, inclusive falhas, intervenções e reposições, observada a proteção de C07.
+O **autor** registra antes da coleta o desenho, os critérios comuns aos comparados, o plano de análise e de encerramento, bem como as versões aplicáveis. O **revisor independente** avalia se a pergunta pode ser respondida. O **editor científico** registra a autorização de início após esse registro e o parecer prévio, antes da primeira tentativa e de qualquer observação oficial, mesmo que a tentativa termine sem resposta. Toda tentativa conserva identidade, inclusive falhas, intervenções e reposições, observada a proteção de C07.
 
 O autor expõe cada desvio e seu impacto. É vedado alterar retroativamente critérios, pesos, dados, participantes, tolerâncias ou janela para favorecer um resultado. Emenda prospectiva identifica quem já conhecia quais observações. Uma escolha fora do plano orientada pelos dados só gera hipótese exploratória. Executar uma regra sequencial prévia exige os controles de H2.1. Ausência de anterioridade ou de registros essenciais impede confirmação e classificação. Manipulação ou seleção oculta exige apuração e aplicação de C08 e C10.
 

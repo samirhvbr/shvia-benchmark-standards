@@ -20,7 +20,7 @@
 |---|---|---|
 | `0.1.0-H1` | 27/12/2026 | Primeira proposta operacional, vinculada à [Constituição](CONSTITUTION.md) `0.1.0-C1`. Exemplo construído à mão, sem execução de avaliação. |
 | `0.2.0-H2` | 27/12/2026 | Proposta vinculada à [Constituição](CONSTITUTION.md) `0.2.0-C2`. Consolidação de três pareceres sobre a primeira revisão. Novos controles, modelos e exemplos fictícios. |
-| `0.4.0-H3` | 27/12/2026 | Reabertura da 0.4. Define a prioridade do gabarito na acurácia e separa as coberturas. Ver G.6. |
+| `0.4.0-H3` | 27/12/2026 | Com a [Constituição](CONSTITUTION.md) `0.4.0-C3`, explicita o início em H1–H2 e a cobrança em H6.4. Define a prioridade do gabarito na acurácia e separa as coberturas. Ver G.6. |
 
 ## H1. Do mandato à decisão
 
@@ -45,7 +45,7 @@ Em cada passagem, conservar identificador da decisão, entradas e respectivas ve
 | Passagem | Quem decide | Condição verificável |
 |---|---|---|
 | Admissão | Editor científico | Ficha de H1.1, origem oficial, composição habilitada, objeto no escopo e prova vigente de D2 |
-| Início | Editor científico | Antes da primeira observação, conferir admissão ainda válida, protocolo A registrado, seleção inicial de configurações, inventário B, controles de H5 e parecer prévio E. Registrar autorização expressa por ID |
+| Início | Editor científico | Antes da primeira tentativa e de qualquer observação oficial, conferir admissão ainda válida, protocolo A registrado, seleção inicial de configurações, inventário B, controles de H5 e parecer prévio E. Registrar autorização expressa por ID |
 | Fechamento | Autor e curador | Data de corte e conciliação de teto, gatilhos datados, reservas não ativadas, rodadas devidas, registros C, ausências e desvios |
 | Mérito | Editor científico | Relatório D, parecer E sobre o pacote público, resposta do autor e decisão individual sobre cada alegação e posição |
 | Divulgação | Publicador | Correspondência com o ato, acesso comprovado de D2, custódia autorizada de D3, permissões e versão conferida conforme H6 |
@@ -67,7 +67,7 @@ Aplicação de C01–C05 e C07. O autor responde pelo plano e pelos registros. O
 
 ### H2.1. Registro prévio e encerramento
 
-Antes da primeira observação oficial, mesmo em estudo apenas descritivo, o autor deposita uma versão datada e imutável do protocolo, com identificador, resumo de integridade e evidência pública de anterioridade. Se a divulgação antecipada dos casos comprometer a avaliação, publica o plano e o compromisso de integridade de um manifesto lacrado. O curador documenta a custódia e a abertura, permitindo conferir a correspondência ao publicar.
+Antes da autorização de início, da primeira tentativa e de qualquer observação oficial, mesmo em estudo apenas descritivo ou se a primeira tentativa não produzir saída, o autor deposita uma versão datada e imutável do protocolo, com identificador, resumo de integridade e evidência pública de anterioridade. Se a divulgação antecipada dos casos comprometer a avaliação, publica o plano e o compromisso de integridade de um manifesto lacrado. O curador documenta a custódia e a abertura, permitindo conferir a correspondência ao publicar.
 
 1. Declare a pergunta, a população e o período de interesse, a unidade de análise, o parâmetro a estimar e o comparador. Especifique a hipótese nula, a alternativa, a direção de benefício, um desfecho principal e a menor diferença que mudaria uma decisão de uso. Para finalidade exclusivamente descritiva, indique o conjunto a descrever e dispense hipóteses de teste com justificativa.
 2. Delimite o universo das configurações consideradas, ainda que seja uma lista restrita. Registre em A a fonte datada, os critérios de convite, acesso e seleção e, por configuração, convites, ofertas de acesso e créditos, diferenças de condições, recusas, exclusões e exceções motivadas. O revisor concilia essa lista com a coorte de D e verifica se trocar apenas as marcas preserva a elegibilidade.
@@ -428,7 +428,7 @@ Em A, congele antes da coleta as regras, os campos e as provas já disponíveis.
 | Campo | Preenchimento |
 |---|---|
 | Mandato e objeto | Estudo … · origem … · modalidade … · finalidade … · questão … · população, local e período … |
-| Autoridade | Constituição e Handbook aplicáveis … · vigência e atos … · protocolo e versão … · registro público, data, resumo e prova de anterioridade … |
+| Autoridade | Constituição e Handbook aplicáveis … · vigência e atos … · protocolo e versão … · registro público, data, resumo e prova de anterioridade … · ID e hora da autorização após registro e parecer prévio, antes da primeira tentativa e de qualquer observação oficial … |
 | Pessoas e interesses | Funções e substitutos … · vínculos, conflitos, créditos e financiamento … · independência e impedimentos … · produto próprio e designações externas … |
 | Condições de abertura | D1 e D2 … · titulares e suplentes habilitados … · canais comum e reservado … · teste datado de recebimento, encaminhamento, recurso e substituição … · contingência, falha e reteste … · plano D3 em B … |
 | Alegação primária | ID … · hipótese nula e alternativa ou finalidade descritiva … · parâmetro … · desfecho … · direção … · comparador … · margem prática e justificativa … |
@@ -651,9 +651,9 @@ Cada linha remete ao dever da Constituição, ao procedimento e à prova por ato
 | [C01](CONSTITUTION.md#c01-missão-e-alcance) | H1.1–1.2, H6.3–6.4 | A e D com finalidade, origem, mandato anterior, ID e cronologia | Editor admite, publicador registra | Recusar admissão sem mandato. Manter BYOK separado conforme H1.1 |
 | [C02](CONSTITUTION.md#c02-independência-e-interesses) | H1.1, H3.2, H6.4, H8.1 | A, C, D e E com declaração e confirmação por pessoa e ato. Se houver crédito, patrocínio ou pressão, termos, valores e resposta | Editor habilitado ou substituto | Impedir atuação sem declaração. Se omissão material posterior, afastar, reabrir atos e aplicar C08 |
 | [C03](CONSTITUTION.md#c03-competências-e-impedimentos) | H1.1–1.3, H2.2, H4.3, H7, H8.1 | Mandatos, ordem, recusas, histórico, A e E. Se produto vinculado, externos. Se parecer disputado em divergência, novo revisor. Se recurso, julgador sem participação prévia | Titular desimpedido ou substituto designa, editor confere composição | Bloquear etapa, substituir e repetir ato incompatível. Redator não decide nem ratifica |
-| [C04](CONSTITUTION.md#c04-protocolo-e-integridade) | H1.2, H2, H3.1, H5.1–5.2, H6.1–6.2 | A anterior e ID do ato de início, B, C e E, gatilhos e tentativas. Se emenda, versão e decisão | Autor e curador reconciliam, revisor confere, editor autoriza início | Impedir primeira observação sem autorização. Recusar confirmação e posto comprometidos |
+| [C04](CONSTITUTION.md#c04-protocolo-e-integridade) | H1.2, H2, H3.1, H5.1–5.2, H6.1–6.2 | A anterior e ID do ato de início, B, C e E, gatilhos e tentativas. Se emenda, versão e decisão | Autor e curador reconciliam, revisor confere, editor autoriza início | Impedir qualquer tentativa ou observação oficial sem autorização prévia. Recusar confirmação e posto comprometidos |
 | [C05](CONSTITUTION.md#c05-evidência-e-limites-das-conclusões) | H2.2–2.4, H3, H4.3–4.4, H5.1, H6.1–6.3 | D e E por ID, referência e parecer de conteúdo, dimensionamento, controles, incerteza, dissenso e resposta. Se serviço, identidade suficiente | Revisor examina, autor responde, editor decide por alegação | Limitar atribuição ou rejeitar a conclusão, mesmo com soma correta |
-| [C06](CONSTITUTION.md#c06-transparência-e-recálculo-público) | H1.2, H2.1, H4, H6 | Inícios, datas, desfechos ou avisos, cobranças, A–E, pacote e memória integral por saída. G é ilustrativo | Curador prepara, revisor recalcula, publicador divulga, editor cobra e suspende | Se faltar divulgação, registrar cobrança e suspender postos vinculados. Sem recálculo, excluir números e postos dependentes |
+| [C06](CONSTITUTION.md#c06-transparência-e-recálculo-público) | H1.2, H2.1, H4, H6.1–6.2, H6.4 | Inícios, datas, desfechos ou avisos, cobranças, A–E, pacote e memória integral por saída. G é ilustrativo | Curador prepara, revisor recalcula, publicador divulga, editor cobra e suspende | Se faltar divulgação, registrar cobrança e suspender postos vinculados. Sem recálculo, excluir números e postos dependentes |
 | [C07](CONSTITUTION.md#c07-privacidade-e-custódia) | H5.3, H6.1, H8.1–8.2 | Direitos, minimização, canal reservado, B e C, teste de recuperação. Se retirada, F e recibos seguros inclusive das cópias | Curador e publicador contêm, editor avalia impacto | Interromper exposição imediatamente. Se a retirada impedir recálculo, perder a posição e aplicar C08 |
 | [C08](CONSTITUTION.md#c08-classificação-e-suspensão) | H3, H4.3–4.4, H6–H8 | D, E, base, contrastes e vigência. Se selo, ficha H7. Se correção ou retorno, F, recálculo, novo parecer, decisão e conferência pública | Revisor confere, editor decide, publicador exibe | Suspender dependências e a coorte se alcance incerto ou base inválida. Rever cada selo. Sem prova de retorno, manter suspensão |
 | [C09](CONSTITUTION.md#c09-contestação-resposta-e-recurso) | H1.1, H7, H8.1 | Ato e testes de D2, processo, extrato, ciências, prazos, decisão e execução. Se recurso, designação e contraditório. E e F conforme o ato | Editor ou substituto, julgador de recurso e publicador | Sem via testada, bloquear admissão, início e resultados oficiais e suspender classificações afetadas até reteste e H8.2. Reabrir se faltou oportunidade. Escalar atraso. Silêncio após oportunidade preserva o rito. Sem interposição, recurso inaplicável |
