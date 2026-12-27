@@ -4,10 +4,19 @@
 
 [Return to the queue](../README.md) · [Review baseline](../../docs/phase-0-1.md)
 
-These checklists describe future work. The three-source instructions take
-precedence for planning because they distinguish the author's assessment
-from the scientific review and carry both through the audit. The complete
-working instructions and reports stay with the editor.
+Use the three-source versions of the planning documents for 0.4, 0.5-A
+and 0.5-B. These are the copies labeled `(1)` in the original set. The
+selection follows their content. The files share a modification date,
+so the suffix alone cannot establish which came first.
+
+| Stage | What identifies the selected version | Expected output |
+|---|---|---|
+| [0.4](#04-consolidation) | Tracks `AUTO02`, `REV02` and `REV03` separately | Revised drafts, private matrix and public summary |
+| [0.5-A](#05-a-independent-audit) | Rebuilds all three inventories before reading the decisions | Audit with the exact revision in `REF_AUDITADA` or an explicit indication that it is unconfirmed |
+| [0.5-B](#05-b-human-deliberation) | Checks `REF_AUDITADA` before recording a decision on the text | Private minutes tied to the audited revision |
+
+The earlier variants remain in the editor's archive. The [input checklist](../README.md#before-04)
+tracks the original reports needed to begin.
 
 ## 0.4 Consolidation
 

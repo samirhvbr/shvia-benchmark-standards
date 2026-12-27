@@ -3,6 +3,13 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.1.1 - make the phase 0 review status readable on GitHub
+
+The [phase 0 queue](https://github.com/samirhvbr/shvia-benchmark-standards/tree/0.1.1/.continue)
+shows the verdicts reported for each draft, finding counts by source and
+the checks still open before consolidation. Readers can follow the plan
+from the repository without access to the private review files.
+
 ## 0.1.1 - organize the phase 0 review queue by source and next step
 
 The queue distinguishes the author's assessment from the two separate
