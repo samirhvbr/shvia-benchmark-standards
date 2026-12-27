@@ -1,57 +1,68 @@
-# Remaining work for the phase 0 drafts
+# Phase 0.5-B agenda
 
-> **Status:** `PROPOSED` · December 27, 2026 · Planning only
+> **Status:** `PROPOSED` · December 27, 2026 · Preparation only · Deliberation has not started
 
-[Return to the queue](../README.md) · [Review baseline](../../docs/phase-0-1.md)
-
-The [first audit](../../docs/phase-0-5-a.md) applies to `0.2.0`.
-Use the three-source mandates labeled `(1)`. Keep the originals and
-both consolidation records intact.
+[Phase 0 queue](../README.md) · [Audit outcome](../../docs/phase-0-5-a-r2.md) · [Open questions](#05-b-human-deliberation) · [Evidence by instrument](#c12-evidence-for-each-instrument)
 
 ## 0.5-A New audit
 
-Use a fresh auditor who took no part in authorship, review or consolidation.
-Identify the exact `0.4.0` commit and check both [draft hashes](../../docs/phase-0-4.md#revision-identity).
-Provide the original reports and baseline first. Share the decisions and
-corrected text after the auditor reconstructs the three inventories.
-
-- [ ] Confirm the exact new revision and check each disposition against
-  the [five responses](../../docs/phase-0-4.md#responses-to-the-first-audit).
-  Rebuild the links in both directions. Inspect the actual actor, action,
-  form and evidence at each destination, including editorial changes.
-- [ ] Review the separate reader records and the unresolved historical
-  claims. Reconcile duplicates, decision coverage, verified fixes, eight
-  outstanding operational checks and the D1–D4 referrals.
-- [ ] Repeat the [verification checks](#verification-checks). Include the
-  cases in G.6 and the additional control with a third scored item.
-  Compare both arms when just one returns a class, when both fail or
-  abstain and when the key is defensible. Check coverage, resource use,
-  bounds and rank eligibility. Recheck the other examples for regressions.
-- [ ] Record a separate verdict for each text and for the pair, including
-  `REF_AUDITADA` or the reason it could not be confirmed. Keep the full
-  report private. A verdict only applies to the revision examined.
+R2 is complete. The Constitution `0.4.0-C3`, Scientific Handbook `0.4.0-H3`
+and the pair are ready for human deliberation. Both remain `PROPOSED`.
+The [first audit](../../docs/phase-0-5-a.md) applies only to C2 and H2.
+The [R2 checklist](https://github.com/samirhvbr/shvia-benchmark-standards/blob/21421a6e169b48af5eb59091f24974029202771e/.continue/phase-0/REVIEW-PLAN.md#05-a-new-audit)
+is preserved with the audited submission.
 
 ## 0.5-B Human deliberation
 
-Joint text deliberation awaits a new audit. Planning for roles, access,
-custody and resources can proceed without approving the texts.
+**First item when convened — establish who has authority to act.**
+No appointment, consultation or approval is recorded here. All questions
+remain open. The three technical verdicts leave the human procedure intact.
 
-**Decision maker** — the competent human authority. The recorder documents
-explicit statements in private minutes and leaves the inputs unchanged.
+Use the [audited commit](https://github.com/samirhvbr/shvia-benchmark-standards/tree/21421a6e169b48af5eb59091f24974029202771e)
+`21421a6e169b48af5eb59091f24974029202771e` and [file digests](../../docs/phase-0-4.md#revision-identity).
+If any reference differs, hold the affected text decision. Independent
+institutional matters may proceed once authority is established. A decision
+on one instrument requires evidence that its dependencies permit separate
+treatment. The Handbook relies on the Constitution for authority.
 
-- [ ] Match the audit, decision matrix, draft revisions and exact commit.
-  Keep affected text approvals on hold if the reference is unconfirmed or
-  the audit requires further work. Identify independent institutional
-  questions that remain answerable.
-- [ ] Start with authority and conflicts. Review D1–D4 and each open
-  objection. For every choice, record the options, consequences, evidence,
-  authority and conditions under a stable `DEC05B-*` ID linked to its sources.
-- [ ] Preserve partial decisions, deferrals, dissent and prior revisions.
-  Keep unresolved matters open. Require a separate express decision for
-  each eligible text under C03 and C12.
-- [ ] Route substantive changes back through consolidation and audit.
-  Record approval, equivalence, ratification, publication, effective date
-  and transition as separate acts with their own evidence.
+### Institutional questions
+
+Twelve referrals from three sources concern [four institutional questions](CONSTITUTION.md#decisões-institucionais-pendentes). Each number below expands to
+a stable ID such as `DEC05B-001`. Each ID reserves a question or a future
+record. No deadline has been set.
+
+| IDs | Open question | Dependency and effect of delay |
+|---|---|---|
+| 001–002 · D1 | What establishes the appointing authority? Who can serve, substitute or hear a challenge? | Establish independent mandates, acceptance, funding, conflicts, external roles and succession before any affected act. No self-appointment. |
+| 003–004 · D2 | Which public and confidential routes, fallback, staffing, retests, deadlines and appeal process are workable? | D1 enables appointments. Compare H8 with justified alternatives. Without tested access through appeal, hold admissions, starts, official results and affected rankings. Preserve protective notices. |
+| 005–006 · D3 | Who holds which rights, for how long and with what resources? How will a second authorized copy, recovery, succession and withdrawal work? | D1 enables stewardship. Choose a viable plan or narrow its scope. Hold dependent distribution and rankings until authorized. |
+| 007–008 · D4 | How should split votes (J1) and conditional waves (O1) affect admissibility and ranking? | Examine blinding, independent arbitration and sensitivity to reversal separately from common triggers, reserves, missing rounds, costs and sequential inference. Hold unsupported comparisons. |
+| 009 · D4 | Which editions, scope, criteria and transition plan should go forward? | Identify dependencies and protect prior registrations. Each instrument needs its own C12 record. There is no automatic migration. |
+| 010–015 · D4 | What duration, review interval, loss, correction, notice and renewal rules apply to each H7 seal? | Consider current conditions separately from dated achievements. No grant follows from selecting a policy. |
+| 016–018 · Optional | Retain the audited wording and records or propose the [three R2 clarifications](../../docs/phase-0-5-a-r2.md#limits-and-follow-up) individually? | Future editorial work only. Leaving these open has no effect on the technical verdict. |
+
+H7 covers open methodology (010), open data (011) and available artifacts
+(012) as current conditions. Internal verification (013), independent
+reproduction (014) and peer review (015) are dated achievements. Define
+the proof, review triggers, suspension and withdrawal for each. A new
+edition starts without seals.
+
+### Evidence outside the vote
+
+- The [five objections](../../docs/phase-0-5-a-r2.md#five-objections) have
+  no remaining technical blocker. Two claims about past work order remain
+  unverified. Preserve that limitation unless dated records establish them.
+- D3 needs separate demonstrations of lawful reconstruction, independent
+  offline recovery from another copy, transfer to a successor and withdrawal
+  across copies. The other four operational checks concern independent
+  official origin, disclosure of every start, evidence per operation and
+  edition, and receipts for corrections and notices. A policy decision
+  cannot establish performance.
+- Keep any future human statements in private draft minutes. Record the
+  authority, options, reasons, conditions, evidence, date and effect under
+  each ID. Keep source links in both directions. Preserve partial answers,
+  dissent and previous revisions. Treat statements with unverified authority
+  as proposals pending validation. Silence leaves the question open.
 
 ### C12 evidence for each instrument
 
@@ -62,6 +73,24 @@ Keep a `DEC05B-*` entry for each act with the instrument, revision,
 digest, responsible person, role, date, evidence link and outcome.
 Private minutes alone cannot establish these acts. Mark missing evidence
 as pending and keep the affected decision on hold.
+
+Each number below reserves a separate record for one instrument and one
+act. All remain pending.
+
+| Act | Constitution C3 | Handbook H3 |
+|---|---|---|
+| Open consultation | 019 | 020 |
+| Close consultation | 021 | 022 |
+| Respond publicly to objections or document their absence | 023 | 024 |
+| Obtain an independent technical opinion | 025 | 026 |
+| Record the reasoned scientific editorial decision | 027 | 028 |
+| Approve the proposal, return it for changes or defer | 029 | 030 |
+| Identify the two final language editions | 031 | 032 |
+| Check equivalence independently | 033 | 034 |
+| Ratify the exact final texts or return them with reasons | 035 | 036 |
+| Publish the act and identified texts | 037 | 038 |
+| Verify that the effective date has arrived | 039 | 040 |
+| Execute and document the approved transition plan | 041 | 042 |
 
 - [ ] Document the mandate, conflicts and substitutions before opening
   proceedings. The independent technical reviewer, scientific editor
@@ -89,27 +118,16 @@ as pending and keep the affected decision on hold.
   perform this check. Reopen deliberation over substantive differences.
 - [ ] Record ratification of the exact final texts, public approval act,
   scope, publication date, nonretroactive effective date and transition
-  plan. Archive safe prior editions and succession links. Preserve the
-  rules attached to existing registrations. A migration that affects
-  comparability needs a new protocol and separate results.
+  plan from item 009. Archive safe prior editions and succession links.
+  Preserve the rules attached to existing registrations. A migration that
+  affects comparability needs a new protocol and separate results.
+
+A vote on D1–D4 cannot approve a proposal. A substantive change requires
+a return to 0.4, another 0.5-A audit and a new express decision on the
+revised text and commit before ratification. For an editorial adjustment,
+compare both editions item by item and preserve the evidence of equivalence.
 
 Keep the private minutes in draft until confirmed. Record any missing act,
 return, dissent or deferral, with reverse links to the audited version.
 An incomplete act or a future effective date leaves the text inoperative.
-Approval of a badge policy grants no badge to a study.
-
-## Verification checks
-
-During 0.5-A, record the expected and observed result, evidence
-and remaining uncertainty for each check.
-
-- Review C01–C12, D1–D4, H1–H9, appendices A–H, cross-references and all
-  six H7 seals.
-- Recalculate SUP-1 from individual records, including interruptions,
-  denominators and rounding. Repeat the two scientific reports' examples
-  separately, including dependence, aggregation and missing observations.
-- Revisit the six governance cases involving an in-house product and a
-  competitor, sponsor pressure, a conflicted appeal, a discontinued model,
-  withdrawal of sensitive data and an erratum affecting a seal.
-- Distinguish offline recalculation from empirical reproduction. These
-  document checks do not authorize experiments, adoption or certification.
+Approval of a seal policy grants no seal to a study.

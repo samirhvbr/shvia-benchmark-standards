@@ -3,6 +3,13 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.5.0 - prepare the phase 0.5-B agenda for human deliberation
+
+The queue now separates authority, access and appeals, preservation and
+adoption from the evidence needed for each instrument. Stable agenda IDs
+keep proposal decisions, final editions and later acts separate. Human
+deliberation has not started.
+
 ## 0.5.0 - record the phase 0.5-A R2 audit of the 0.4.0 proposals
 
 The second audit found both proposals and the pair ready for human

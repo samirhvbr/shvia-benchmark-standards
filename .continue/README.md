@@ -13,7 +13,7 @@ Both drafts remain `PROPOSED` with no effective date.
 | [Scientific Handbook `0.4.0-H3`](phase-0/SCIENTIFIC-HANDBOOK.md) | Ready for human deliberation |
 | C3 and H3 together | Ready for human deliberation |
 
-[Revision hashes](../docs/phase-0-4.md#revision-identity) · [0.5-B plan](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) · [C12 evidence by instrument](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument)
+[Revision hashes](../docs/phase-0-4.md#revision-identity) · [0.5-B agenda](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) · [C12 evidence by instrument](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument)
 
 ## Progress
 
@@ -26,7 +26,7 @@ Both drafts remain `PROPOSED` with no effective date.
 | 0.4 · Consolidation | Revised | [Decisions and checks](../docs/phase-0-4.md) · The first edition remains available at `0.2.0`. |
 | 0.5-A · First audit | Completed on C2 and H2 | [Return of the pair](../docs/phase-0-5-a.md) · The verdict applies only to `0.2.0`. |
 | 0.5-A · R2 | Completed on C3 and H3 | [Results and limits](../docs/phase-0-5-a-r2.md) · Three optional clarifications remain. |
-| **0.5-B · Human deliberation** | **Not started** | [Check authority and conflicts first](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) |
+| **0.5-B · Human deliberation** | **Agenda prepared · Not started** | [Check authority and conflicts first](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) |
 
 ## What still needs evidence
 
@@ -52,9 +52,10 @@ declarations support separate work, with limits on provable isolation.
 
 [D1–D4](phase-0/CONSTITUTION.md#decisões-institucionais-pendentes) cover
 appointments and conflicts, access and appeals, stewardship, and adoption.
-All four remain open. Publication alone grants no mandate, seal or effective
-date. The normative US English edition and final Brazilian Portuguese
-translation await approval.
+All four remain open. The agenda makes no appointments. Publication alone
+grants no mandate, seal or effective date. Preparation of the normative US
+English edition and final Brazilian Portuguese translation awaits approval
+of each proposal.
 
 ## Maintaining this queue
 
