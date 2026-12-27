@@ -3,6 +3,14 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.4.0 - resolve accuracy scoring when a common item lacks a defensible key
+
+A missing key leaves every due round on that item unscored, even when
+only one system fails. Recorded resource use still counts. The proposed
+Handbook separates these outcomes in the protocol and reporting forms.
+The two-case check in G.6 contrasts the resulting bounds with the zeros
+that terminal failures receive when the key is defensible.
+
 ## 0.3.0 - record the independent phase 0.5-A audit outcome
 
 The [audit summary](https://github.com/samirhvbr/shvia-benchmark-standards/blob/0.3.0/docs/phase-0-5-a.md)

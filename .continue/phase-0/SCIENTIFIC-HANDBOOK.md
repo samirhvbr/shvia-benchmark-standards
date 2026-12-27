@@ -1,6 +1,6 @@
 # Scientific Handbook do SHVIA Benchmark
 
-> **Status:** `PROPOSED` · Minuta em português do Brasil · 27/12/2026 · Revisão `0.2.0-H2` · Etapa 0.4
+> **Status:** `PROPOSED` · Minuta em português do Brasil · 27/12/2026 · Revisão `0.4.0-H3` · Etapa 0.4
 >
 > Sem vigência. Todos os procedimentos, limiares de decisão e selos abaixo são propostas para revisão. Nenhum estudo, parecer, selo ou aprovação é anunciado por este documento.
 
@@ -20,6 +20,7 @@
 |---|---|---|
 | `0.1.0-H1` | 27/12/2026 | Primeira proposta operacional, vinculada à [Constituição](CONSTITUTION.md) `0.1.0-C1`. Exemplo construído à mão, sem execução de avaliação. |
 | `0.2.0-H2` | 27/12/2026 | Proposta vinculada à [Constituição](CONSTITUTION.md) `0.2.0-C2`. Consolidação de três pareceres sobre a primeira revisão. Novos controles, modelos e exemplos fictícios. |
+| `0.4.0-H3` | 27/12/2026 | Reabertura da 0.4. Define a prioridade do gabarito na acurácia e separa as coberturas. Ver G.6. |
 
 ## H1. Do mandato à decisão
 
@@ -95,7 +96,7 @@ O curador mantém um inventário por caso com origem, data, permissão de uso, t
 
 **Julgamento automatizado.** Quando um sistema avaliar o mérito das respostas, fixe antes da coleta responsável, vínculos, versão, instruções, parâmetros, regra de conversão e critérios de aceitação, inclusive limites de erro. Esse julgamento não substitui as decisões pessoais de C03. Antes do uso, o revisor independente confronta o juiz com referências defensáveis fora da amostra, mede erros por classe e configuração pertinente e testa trocas de marca e ordem mantendo o conteúdo. Registre resultados, incerteza e decisão frente aos critérios. Justifique controles inaplicáveis. Repita a validação após mudanças relevantes (H5.1). Sem validação suficiente, retenha as conclusões e postos dependentes. Preserve entradas permitidas, decisões efetivas, falhas e sua conversão, de modo que H6 dispense nova consulta.
 
-**Sensibilidade.** Mesmo após maioria ou arbitragem, documente cada alternativa e a evidência para descartá-la ou mantê-la. Aplique a regra prévia de ambiguidade igualmente aos comparados. Recalcule sob as combinações plausíveis que possam mudar a decisão, preservando as referências comuns entre braços, ou demonstre limites que cubram essas combinações. Publique a faixa, os empates e as inversões. Se a ordem ou o mérito mudar, condicione a conclusão e os postos ao cenário identificado, sem declarar vitória geral. Sem referência defensável, registre ausência para a acurácia. Correção posterior segue H8.
+**Sensibilidade.** Mesmo após maioria ou arbitragem, documente cada alternativa e a evidência para descartá-la ou mantê-la. Aplique a regra prévia de ambiguidade igualmente aos comparados. Recalcule sob as combinações plausíveis que possam mudar a decisão, preservando as referências comuns entre braços, ou demonstre limites que cubram essas combinações. Publique a faixa, os empates e as inversões. Se a ordem ou o mérito mudar, condicione a conclusão e os postos ao cenário identificado, sem declarar vitória geral. Se nenhuma referência for defensável, prevalece a ausência de acurácia em todas as rodadas devidas do item em todos os braços, qualquer que seja a saída ou falha. Fixe essa prioridade no protocolo, antes da coleta. A perda do gabarito não autoriza excluir o item nem repetir a rodada. Correção posterior segue H8.
 
 ### H2.3. Objeto comparado e tamanho do estudo
 
@@ -109,12 +110,14 @@ Justifique separadamente o número de unidades independentes e o número de roda
 
 O manifesto identifica cada rodada por caso e configuração. Cada tentativa, inclusive interrompida, ganha um identificador próprio e vínculo com a rodada e a tentativa anterior. Preserve em ordem o estado inicial, horários, entradas, saída original quando houver, consumo, eventos, término e decisão de inclusão, sob as salvaguardas de C07. Registre qualquer ajuda humana com autor, momento, conteúdo permitido, motivo e efeito. Ajuda não prevista impede alegar desempenho autônomo nas rodadas afetadas.
 
+**Ordem de aplicação.** Primeiro determine a ativação e, se houver interrupção externa, o destino da tentativa conforme a regra prévia abaixo. Em seguida, para a acurácia, verifique a referência comum antes de atribuir qualquer zero ou um. Sem gabarito defensável, registre ausência sem tentativa ou após tentativa, conforme o registro de cada braço. Aplique as colunas de consistência e de recursos separadamente, ainda que a acurácia esteja ausente.
+
 | Evento na rodada | Acurácia | Consistência nos casos repetidos | Custo e tempo |
 |---|---|---|---|
 | Reserva não ativada conforme H2.1 | Fora da base | Não forma pares | Fora da base |
 | Classe válida e gabarito defensável | Um se correta, zero se errada, sem nova chance | Conta a classe, inclusive no erro | Somar o consumo |
-| Classe válida sem gabarito defensável | Ausente | Conta a classe se verificável | Somar o consumo |
-| Abstenção, saída inválida, falha ou tempo limite atribuível ao sistema | Zero, sem nova chance | Pares com essa rodada nunca concordam | Somar o consumo |
+| Classe válida sem gabarito defensável | Ausente após tentativa | Conta a classe se verificável | Somar o consumo |
+| Abstenção, saída inválida, falha ou tempo limite atribuível ao sistema | Com gabarito defensável, zero. Sem ele, ausente após tentativa. Sem nova chance | Pares com essa rodada nunca concordam | Somar o consumo |
 | Interrupção externa comprovada com reposição autorizada | Aplicar à reposição a linha do seu desfecho | Só a reposição ocupa a rodada | Incluir as duas tentativas |
 | Causa incerta, interrupção externa sem reposição válida ou nova interrupção externa | Ausente após tentativa | Incompleta | Manter subtotais e cobertura |
 | Rodada devida sem tentativa | Ausente sem tentativa | Incompleta | Registrar a lacuna sem imputar consumo |
@@ -131,13 +134,13 @@ Aplicação de C04–C06 e C08. O autor publica a conta por configuração e o r
 
 Em cada configuração, use o plano efetivo de H2.1. Conte em `N` os casos elegíveis com ao menos uma rodada devida. Para cada caso `i`, `Rᵢ ≥ 1` é o número de rodadas devidas, inclusive as ausentes. Assim, `M = Σᵢ Rᵢ` é o total devido. Com `N = 0`, não há estimativa. No restante de H3, “planejada” designa uma rodada devida. Cada caso tem o mesmo peso na qualidade, mesmo se o número de rodadas variar. Para outra população ponderada, registre a origem dos pesos positivos e calcule a média de casos `Σᵢ wᵢ qᵢ / Σᵢ wᵢ`, em que `qᵢ` é o valor por caso. Publique também o cálculo sem pesos.
 
-Denominador zero torna a medida indefinida. Publique a reconciliação de H2.4 e a cobertura de cada métrica por caso e sistema. Com lacunas na acurácia, calcule dois extremos mantendo os denominadores, atribuindo zero a todas as ausentes e depois um a todas elas. Esses limites descrevem a perda de informação e não quantificam o erro amostral. Mostre resultados sobre casos completos apenas como sensibilidade. Sem cobertura integral na base da métrica, não publique para ela estimativa pontual oficial nem posição.
+Denominador zero torna a medida indefinida. Publique a reconciliação de H2.4 e a cobertura de cada métrica por caso e sistema. A cobertura de acurácia é a fração de rodadas devidas pontuadas, distinta da fração tentada e da cobertura dos recursos. Com lacunas na acurácia, inclusive por falta de gabarito, calcule dois extremos mantendo os denominadores, atribuindo zero a todas as ausentes e depois um a todas elas. Esses limites descrevem a perda de informação e não quantificam o erro amostral. Mostre resultados sobre casos completos apenas como sensibilidade. Sem cobertura integral na base da métrica, não publique para ela estimativa pontual oficial nem posição.
 
 ### H3.2. Medidas separadas
 
 | Dimensão | Definição e unidade | Leitura e limite |
 | --- | --- | --- |
-| Qualidade por acurácia | Para o caso `i` e rodada `r`, `xᵢᵣ = 1` se a classe coincide com o gabarito e `0` nos erros definidos em H2.4. `qᵢ = Σᵣ xᵢᵣ / Rᵢ`. Acurácia em % `A = 100 × Σᵢ qᵢ / N` | Maior é melhor. Com uma rodada por caso, `100 × acertos / N`. A média pode ocultar erros em classes raras. Mostre a tabela de contagens por classe real e prevista, com falhas separadas |
+| Qualidade por acurácia | Para o caso `i` e rodada `r`, com gabarito defensável, `xᵢᵣ = 1` se a classe coincide com o gabarito e `0` nos erros definidos em H2.4. Sem ele ou sem desfecho avaliável, use só os limites de H3.1. Com cobertura integral, `qᵢ = Σᵣ xᵢᵣ / Rᵢ`. Acurácia em % `A = 100 × Σᵢ qᵢ / N` | Maior é melhor. Com uma rodada por caso, `100 × acertos / N`. A média pode ocultar erros em classes raras. Mostre a tabela de contagens por classe real e prevista, com falhas separadas |
 | Custo operacional | Na moeda e data de referência, `C = Σₐ cₐ / M` por rodada planejada. Para a tentativa `a`, `cₐ` soma quantidades vezes tarifas unitárias e parcelas fixas alocadas pela regra prévia | Menor indica menor despesa no cenário tarifário usado. Publique quantidades, tarifas, rateios, câmbio, descontos e créditos em separado. Diferencie preço estimado de valor pago |
 | Tempo operacional | `T = Σₐ tₐ / M` segundos por rodada planejada. `tₐ` é o tempo decorrido do envio ao término ou interrupção, em relógio monotônico | Menor indica menos tempo acumulado por rodada. Exclui espera entre tentativas e soma intervalos paralelos. Não estima duração total do estudo nem latência de cauda |
 | Consistência de classificação | Para cada caso com `Rᵢ ≥ 2`, divida os pares não ordenados de rodadas com a mesma classe válida por `Rᵢ × (Rᵢ − 1) / 2`. Multiplique a média dessas frações entre os casos com repetição por 100 | Maior indica maior concordância em %. Duas falhas não formam concordância. Erros idênticos podem ser consistentes. Com uma rodada em todos os casos, a métrica é indefinida |
@@ -310,7 +313,7 @@ Uma decisão humana já consolidada pode entrar como observação se houver rubr
 
 O protocolo identifica a população, o período, o conjunto comum de casos, os orçamentos, a exposição, os recursos permitidos, a métrica primária, a direção e a regra de elegibilidade. O autor reconcilia em D cada configuração do recorte inicial de A com a lista da edição. Mostra fonte e data, convites, acesso, créditos, recusas, exceções e motivo de cada inclusão ou exclusão, inclusive antes da coleta. O revisor verifica se as mesmas condições levariam à mesma decisão com as marcas trocadas. O editor justifica a comparabilidade e limita a conclusão ao recorte documentado. Mudança relevante de finalidade, cobertura ou critério abre outra coorte.
 
-Conferir por braço o teto e o plano devido conforme o gatilho comum registrado em H2. Uma reserva comprovadamente não ativada fica fora do denominador. Manter toda rodada devida e perdida no denominador de cobertura e aplicar H3. Para cada alegação, usar o mesmo alvo, suporte, pesos efetivos e denominadores da métrica no posto e no contraste. Sem comparabilidade ou cobertura exigida para a medida, não atribuir posto. Se a medida exigir gabarito, a referência precisa ser defensável. Se alternativas plausíveis de julgamento ou de composição do índice inverterem a ordem, identificar cada cenário e condicionar a conclusão.
+Conferir por braço o teto e o plano devido conforme o gatilho comum registrado em H2. Uma reserva comprovadamente não ativada fica fora do denominador. Manter toda rodada devida e perdida no denominador de cobertura e aplicar H3. Para cada alegação, usar o mesmo alvo, suporte, pesos efetivos e denominadores da métrica no posto e no contraste. Sem comparabilidade ou cobertura exigida para a medida, não atribuir posto. Para acurácia, um único item devido sem gabarito defensável impede ponto oficial e posto em todos os braços na base comum, inclusive se todos falharem. Julgar a elegibilidade de cada outra métrica por sua própria cobertura e demais requisitos. Se alternativas plausíveis de julgamento ou de composição do índice inverterem a ordem, identificar cada cenário e condicionar a conclusão.
 
 Para uma métrica orientada para que maior seja melhor, a **posição descritiva** de uma configuração é `1 + número de configurações elegíveis da mesma coorte com valor estritamente maior`. Para menor ser melhor, inverter a desigualdade. A base identifica os elegíveis da edição e seu total. A posição é um inteiro sem arredondamento. Usar valores exatos antes da apresentação, com postos 1, 1, 3 em caso de empate no topo. Exibir identificadores em ordem lexical dentro do empate apenas para leitura.
 
@@ -438,7 +441,7 @@ Em A, congele antes da coleta as regras, os campos e as provas já disponíveis.
 | Ondas | Teto e lista de IDs por braço … · obrigatórias e reservas … · gatilho comum, data e prova … · alvo efetivo … · regra de parada, estimador, intervalo e controle do erro sequencial … |
 | Coleta | Inventário B … · controles … · recursos … · invariantes e tolerâncias justificadas … · relógios … · ajuda permitida … · falhas, ausências, reposições e exclusões … |
 | Análise | Fichas de métricas e fórmulas … · denominadores … · pesos e sensibilidade … · contrastes e famílias … · incerteza e multiplicidade … · critérios de concordância, empate e posição … |
-| Ficha por medida e contraste | ID, população, unidade e sentido … · N, Rᵢ, M, pares, amostras desiguais e pesos efetivos … · destino de cada evento por métrica … · grupo × estrato, índices e dependências … · estimativa exata e exibição … |
+| Ficha por medida e contraste | ID, população, unidade e sentido … · N, Rᵢ, M, pares, amostras desiguais e pesos efetivos … · prioridade da ausência de gabarito na acurácia em todos os braços (H2.4) … · destino de cada evento por métrica … · grupo × estrato, índices e dependências … · estimativa exata e exibição … |
 | Índice e concordância | Bases, funções, pesos por dimensão e caso … · justificativa, medidas originais e cenário comum separado … · δ, Δ, incerteza conjunta, inversão e fronteiras por alegação … |
 | Fronteiras | Confirmatórias … · exploratórias … · dados já conhecidos … · análises intermediárias … · pausas e retomada … · encerramento e prioridade dos critérios … |
 | Custódia e calendário | Autorização … · proteção … · distribuição e preservação … · data de divulgação mesmo se inconclusivo … · canal de contestação … |
@@ -472,11 +475,11 @@ Manter uma linha por ID do teto em cada braço, inclusive reservas inativas. Lig
 | Condições iniciais | Inventário … · restauração e hora … · comparação de invariantes … · variações externas … · parâmetros e semente quando aplicável … |
 | Observação | Entrada ou referência segura … · início e fim UTC … · relógio e duração … · saída original autorizada ou motivo de ausência … · evento terminal e evidência … |
 | Intervenção | Quem … · quando … · conteúdo e justificativa … · autorização … · efeito sobre o resultado … |
-| Julgamento | Gabarito e versão … · regra … · votos originais … · divergência e resolução … · classe final … |
+| Julgamento | Gabarito comum e versão ou motivo de indefensabilidade … · regra … · votos originais … · divergência e resolução … · classe final … |
 | Trilha da decisão | Pessoas e registros de interesse … · informação visível e horário UTC de cada acesso e voto … · terceiro voto antes do acesso aos demais … · razão por alternativa mantida ou excluída … · decisão, fechamento e revelação UTC … · sensibilidade conjunta … |
 | Serviço avaliador | ID de B … · ordem e variante … · julgamento congelado … · conversão … · prova e limites da validação … |
 | Tratamento | Causa … · comprovante … · decisão e instante … · reposição … · desvio … · inclusão por métrica, valor, peso e justificativa de exclusão … |
-| Contribuição | ID e versão da ficha … · unidade … · denominador devido … · par ou ausência … · peso efetivo … · cobertura … · efeito sobre estimativa, limites e posto … |
+| Contribuição | ID e versão da ficha … · unidade … · denominador devido … · par ou ausência … · peso efetivo … · se faltar gabarito, ausência de acurácia mesmo em falha … · cobertura por medida, pares e consumo preservados quando observados … · efeito sobre estimativa, limites e posto … |
 | Recursos | Quantidades por item … · tarifas e moeda … · parcelas fixas … · descontos e créditos … · custo … · tempo … |
 | Rastreabilidade | Registro de origem … · transformação pública … · restrições … · conferência do curador … · saídas dependentes … |
 
@@ -488,7 +491,7 @@ Manter uma linha por ID do teto em cada braço, inclusive reservas inativas. Lig
 | Responsabilidade | Autoria e contribuições … · interesses, financiamento e créditos … · pareceres, respostas e decisões … |
 | Admissão e divulgação | Prova vigente de canais e contingência … · rol inicial, convites, condições, recusas, desvios e seleção final … · ato de início … · data prevista e realizada ou aviso, pressão, decisão, cobrança, histórico e próxima atualização … |
 | Cobertura | População e janela … · elegíveis e excluídos por motivo … · grupos independentes … · rodadas planejadas, pontuadas e ausentes … · tentativas interrompidas e repostas … |
-| Reconciliação por braço | Teto … = inativas … + devidas … · devidas … = pontuadas … + ausentes sem … e com tentativa … · prova do gatilho … · alvo atingido … · recursos observados, lacunas e subtotais … |
+| Reconciliação por braço | Teto … = inativas … + devidas … · devidas … = pontuadas … + ausentes sem … e com tentativa … · dessas ausentes, quantas por falta de gabarito em cada categoria, inclusive falhas sem zero … · rodadas tentadas, cobertura da acurácia, pares avaliáveis e cobertura por recurso … · prova do gatilho … · alvo atingido … · recursos observados, lacunas e subtotais … |
 | Qualidade da evidência | Gabarito e discordâncias … · exposição … · validação … · desvios … · intervenção humana … · limitações de atribuição e de generalização … |
 | Resultados | Desfecho principal … · demais desfechos, inclusive desfavoráveis e inconclusivos … · análises exploratórias … · perdas e sensibilidade … · tabela de contrastes e interpretação … |
 | Robustez | Desacordos, cenários conjuntos e efeito após arbitragem … · juiz e validação … · ID, unidade e pesos efetivos por dimensão … · contraste exato … · cenários alternativos e conclusão condicionada … |
@@ -625,6 +628,19 @@ Cada um viu somente textos e rubrica ao votar. W recebeu os votos anteriores e s
 | Q | 1 | 1 | 1 | 0 | R | R | R | R |
 
 R é reserva inativa sem tentativa. Cada braço tem teto 8, quatro inativas, quatro devidas, quatro pontuadas, custo 4 e cobertura 4/4. Neste recorte P tem 100% e Q tem 75%, postos descritivos 1 e 2 se elegíveis. Num **outro plano**, com os oito obrigatórios desde o início e a mesma coleta, as quatro células R de cada braço passam a ausentes sem tentativa. Cobertura 4/8 e gasto observado 4 por braço. Limites de P de 50% a 100% e de Q de 37,50% a 87,50%, sem ponto ou posto oficial. Em uma variante desse plano obrigatório, sem a restrição de saldo de B1, P05 sofre interrupção externa comprovada antes da saída, sem reposição válida. P tem uma ausência após tentativa e três sem tentativa, cinco tentativas e gasto observado 5. Q continua com quatro ausências sem tentativa e gasto 4. Os limites não mudam. O protocolo determina qual plano se aplica.
+
+### G.6. Falha em item sem gabarito
+
+Exemplo fictício com dois casos de mesmo peso e uma rodada obrigatória por braço e caso, sem reposição. A tarifa fictícia é de uma unidade monetária por segundo. Todas as tentativas terminaram e foram medidas.
+
+| Caso | Gabarito comum | X | Y |
+|---|---|---|---|
+| 1 | A | A em 2 s | C em 4 s |
+| 2 | Nenhuma referência defensável | Limite próprio de 6 s | Limite próprio de 6 s |
+
+Cada braço tentou 2/2 e pontuou 1/2. Há uma ausência após tentativa em cada braço, nenhuma sem tentativa. Para X os extremos são `(1 + 0)/2` e `(1 + 1)/2`, de 50% a 100%. Para Y são `(0 + 0)/2` e `(0 + 1)/2`, de 0% a 50%. Nenhum recebe ponto oficial ou posto de acurácia. Não há pares. A cobertura de tempo e custo é 2/2 em ambos. X soma 8 s e 8 unidades, Y soma 10 s e 10 unidades. Por rodada devida são 4 s e 4 unidades para X, 5 s e 5 unidades para Y.
+
+Mantendo as medições, trocar o segundo desfecho de um ou dos dois braços por classe válida, abstenção, saída inválida ou outra falha própria preserva essas contas enquanto faltar gabarito. Como controle, em outro exercício com gabarito A defensável no segundo item e os dois limites atingidos, ambos recebem zero nesse item. A cobertura de acurácia passa a 2/2, X obtém 50% e Y 0%. A elegibilidade para postos ainda depende de H6.3.
 
 ## H. Matriz de rastreabilidade
 
