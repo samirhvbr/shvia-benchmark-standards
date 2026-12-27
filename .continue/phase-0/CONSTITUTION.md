@@ -1,8 +1,8 @@
 # Constituição do SHVIA Benchmark
 
-> **Status:** `PROPOSED` · Minuta em português do Brasil · 27/12/2026 · Revisão `0.1.0-C1` · Etapa 0.1
+> **Status:** `PROPOSED` · Minuta em português do Brasil · 27/12/2026 · Revisão `0.2.0-C2` · Etapa 0.4
 >
-> Sem vigência. Esta proposta ainda depende de revisão independente e de deliberação. A publicação da versão do repositório não aprova nenhum artigo.
+> Sem vigência. A consolidação ainda depende de auditoria independente e deliberação humana. A publicação da versão do repositório não aprova nenhum artigo.
 
 ## Sumário
 
@@ -26,6 +26,7 @@
 | Revisão | Data | Registro |
 |---|---|---|
 | `0.1.0-C1` | 27/12/2026 | Proposta inicial para leitura conjunta com o Scientific Handbook `0.1.0-H1`. Nenhum parecer ou voto de aprovação registrado nesta edição. |
+| `0.2.0-C2` | 27/12/2026 | Consolidação com o Scientific Handbook `0.2.0-H2`. Esclarece impedimentos, validade da classificação e acesso à contestação. D1–D4 continuam abertas. |
 
 ## Preâmbulo
 
@@ -41,7 +42,7 @@ O **editor científico** delimita no registro de cada estudo sua finalidade, mod
 
 ## C02. Independência e interesses
 
-Cada participante declara antes de atuar e atualiza antes da decisão suas funções, vínculos com fornecedores e concorrentes, participação financeira ou intelectual, patrocínios, pagamentos, doações, descontos, créditos de computação e acesso privilegiado. Na ausência de interesses, registra declaração negativa. O **autor** credita contribuições individuais e informa quem pagou, quanto ou em que faixa, em que condições e com que influência sobre desenho, análise e divulgação.
+Cada participante declara antes de atuar e confirma ou atualiza antes de cada decisão suas funções, vínculos com fornecedores e concorrentes, participação financeira ou intelectual, patrocínios, pagamentos, doações, descontos, créditos de computação e acesso privilegiado. Na ausência de interesses, registra declaração negativa. O **autor** credita contribuições individuais e informa quem pagou, quanto ou em que faixa, em que condições e com que influência sobre desenho, análise e divulgação.
 
 O **editor científico** publica as declarações pertinentes, os termos que afetam a independência e a decisão fundamentada sobre impedimentos, resguardando dados pessoais. O patrocinador pode apontar erros pelos canais comuns. Não pode escolher o resultado, vetar publicação, controlar a revisão ou condicionar recursos à classificação. Contrato incompatível impede o estudo oficial. Omissão material afasta o interessado, reabre decisões afetadas e aciona C08 se houver publicação.
 
@@ -60,13 +61,15 @@ O **titular do projeto** mantém um registro público de designações por estud
 
 Uma equipe pequena pode reunir autoria, curadoria e publicação material na mesma pessoa. **Autor, revisor e editor são pessoas distintas** no mesmo estudo. O julgador não participa de nenhuma fase anterior do caso. Quem participou do desenvolvimento do objeto avaliado, tem ganho direto com a decisão ou está subordinado a interessado não pode revisar, aprovar ou julgar. A elaboração da proposta de norma também impede que o autor atue como seu revisor ou editor decisor. A simples declaração do vínculo não sana o impedimento.
 
-O titular designa substitutos desimpedidos. Se ele próprio estiver impedido, a designação e a decisão passam a um substituto independente de mandato registrado previamente. Para produto do projeto ou de parte vinculada, revisor, editor e eventual julgador devem ser externos ao projeto e à cadeia de interesse, com liberdade de publicar dissenso. O ato identifica a relação, a seleção e quem financiou a revisão. Sem composição válida, não se inicia a etapa correspondente. Se o vínculo surgir depois, repete-se a decisão com pessoas habilitadas, preservando-se as razões anteriores.
+Os impedimentos por desenvolvimento, ganho direto ou subordinação alcançam também os dois avaliadores e o árbitro que definem o gabarito ou pontuam respostas. São três pessoas distintas, independentes entre si e dos interessados, inclusive patrocinadores e concorrentes. Quando o estudo inclui produto do projeto ou de parte vinculada, esses avaliadores, o árbitro, o revisor, o editor e o eventual julgador devem ser externos ao projeto e à cadeia de interesse, com liberdade de publicar dissenso. O ato identifica a relação, a seleção e quem financiou a revisão.
+
+O titular aplica uma ordem de designação e substituição definida antes do caso. Ninguém decide a própria habilitação ou escolhe o julgador de causa em que seja parte. Se o titular for parte, estiver impedido ou tiver sua atuação impugnada, um substituto independente com mandato prévio assume desde a triagem todas as atribuições do titular naquele caso. Sem composição válida, não se inicia a etapa correspondente. Se um impedimento surgir depois, pessoas habilitadas repetem os atos afetados, inclusive votos, preservando as razões anteriores.
 
 ## C04. Protocolo e integridade
 
 O **autor** registra antes da coleta o desenho, os critérios comuns aos comparados, o plano de análise e de encerramento, bem como as versões aplicáveis. O **revisor independente** avalia se a pergunta pode ser respondida. O **editor científico** registra a decisão antes da primeira observação oficial. Toda tentativa conserva identidade, inclusive falhas, intervenções e reposições, observada a proteção de C07.
 
-O autor expõe cada desvio e seu impacto. É vedado alterar retroativamente critérios, pesos, dados, participantes, tolerâncias ou janela para favorecer um resultado. Emenda prospectiva identifica quem já conhecia quais observações. Uma escolha orientada pelos dados só gera hipótese exploratória. Ausência de anterioridade ou de registros essenciais impede confirmação e classificação. Manipulação ou seleção oculta exige apuração e aplicação de C08 e C10.
+O autor expõe cada desvio e seu impacto. É vedado alterar retroativamente critérios, pesos, dados, participantes, tolerâncias ou janela para favorecer um resultado. Emenda prospectiva identifica quem já conhecia quais observações. Uma escolha fora do plano orientada pelos dados só gera hipótese exploratória. Executar uma regra sequencial prévia exige os controles de H2.1. Ausência de anterioridade ou de registros essenciais impede confirmação e classificação. Manipulação ou seleção oculta exige apuração e aplicação de C08 e C10.
 
 ## C05. Evidência e limites das conclusões
 
@@ -90,11 +93,15 @@ Diante de exposição plausível, curador e publicador interrompem imediatamente
 
 O **editor científico** identifica a coorte comparável, o protocolo, a data de referência, as decisões por alegação e a prova de recálculo antes de autorizar uma classificação. Autoriza somente comparações de mesma finalidade, com condições justificadamente comparáveis. Resultados privados, meramente exploratórios, sem parecer válido ou sem evidência para a posição ficam de fora. Cada selo próprio tem escopo e decisão específicos.
 
+A base de comparação, com a identidade e o número de elegíveis naquela edição, integra cada alegação de posição. Mudança ou dúvida material sobre essa base suspende todos os postos da lista, mesmo os de ordinal inalterado. Medidas individuais e contrastes independentes da alteração podem subsistir com fundamento próprio. Uma lista diferente exige nova edição verificada.
+
 Falta de insumo essencial, conflito omitido, erro capaz de mudar a ordem, violação de privacidade ou divergência fundamentada que comprometa a conclusão exigem suspensão cautelar das posições dependentes. Se a extensão for desconhecida, suspende-se a coorte afetada. O **publicador** marca a suspensão, a abrangência e a data, sem apresentar posição suspensa como atual. O editor só restabelece uma posição por ato motivado, depois de nova verificação do pacote e parecer independente. Perda de atualidade é identificada separadamente de erro histórico.
 
 ## C09. Contestação, resposta e recurso
 
-Qualquer pessoa pode contestar um protocolo, conclusão, classificação, selo, omissão ou atuação de participante, inclusive por canal reservado quando necessário. O **publicador** fornece identificador, data, escopo e andamento em registro público sanitizado. O **editor científico** comunica os fundamentos aos afetados, assegura prazo comum para resposta e publica decisão motivada com as respostas ou sínteses fiéis. Preserva o dissenso. A ausência de resposta não prova concordância.
+A admissão de um estudo, a divulgação de resultados oficiais e a manutenção da classificação exigem acesso comprovado à contestação e ao recurso (D2). A indisponibilidade desses meios não dispensa a publicação de avisos seguros nem a proteção de C07.
+
+Qualquer pessoa pode contestar um protocolo, conclusão, classificação, selo, omissão ou atuação de participante, inclusive por canal reservado quando necessário. O **publicador** fornece identificador, data, escopo e andamento em registro público sanitizado. O **editor científico** desimpedido reexamina a decisão quando se questiona apenas o mérito. Se a questão envolver sua conduta, interesse ou habilitação, o substituto desimpedido assume desde a triagem, inclusive para decidir cautelares. Quem conduz a primeira instância comunica os fundamentos aos afetados, assegura prazo comum para resposta e publica decisão motivada com as respostas ou sínteses fiéis. Preserva o dissenso. A ausência de resposta não prova concordância.
 
 O interessado pode recorrer ao **julgador independente** de C03. A decisão identifica a evidência apreciada, os argumentos acolhidos e rejeitados e a providência exigida. Ato sem contraditório ou proferido por pessoa impedida volta a exame. Atraso exige aviso e escalonamento ao substituto, sem aprovação por silêncio. O procedimento preserva medidas urgentes de proteção e suspensão. Evidência nova relevante permite reabrir o caso.
 
@@ -112,9 +119,9 @@ O **editor científico** registra as versões aplicáveis e fundamenta a soluç�
 
 ## C12. Aprovação, emendas e transição
 
-O **titular do projeto** abre processo público para cada instrumento ou emenda, com texto identificado, motivação, diferenças, prazo de manifestações e avaliação de impacto. Exige parecer técnico independente, resposta pública às objeções e decisão científica favorável de editor desimpedido. O titular ou substituto habilitado de C03 ratifica ou devolve o texto com razões. É vedado dispensar uma dessas instâncias. Protocolos individuais seguem C04, sem poder de emenda implícita.
+O **titular do projeto** abre processo público para cada instrumento ou emenda, com texto identificado, motivação, diferenças, prazo de manifestações e avaliação de impacto. Exige parecer técnico independente, resposta pública às objeções e decisão científica favorável de editor desimpedido. O titular ou substituto habilitado de C03 ratifica ou devolve o texto com razões. Revisão técnica, decisão científica e ratificação cabem a pessoas distintas, alheias à redação do texto em exame. Se o titular participou da redação, tradução, revisão, decisão científica ou conferência de equivalência, suas atribuições institucionais no processo cabem ao substituto independente de mandato prévio. É vedado dispensar uma dessas instâncias. Protocolos individuais seguem C04, sem poder de emenda implícita.
 
-O ato de aprovação identifica versão exata, autoridades, data de publicação, data de vigência não retroativa, âmbito e plano de transição. Após aprovação da proposta, o projeto prepara a edição normativa em inglês dos EUA e a tradução brasileira definitiva. A conferência independente de equivalência e a ratificação dos textos finais identificados antecedem a vigência. Diferença substantiva reabre a deliberação. Prevalece a edição normativa identificada no ato.
+O ato de aprovação identifica versão exata, autoridades, data de publicação, data de vigência não retroativa, âmbito e plano de transição. Após aprovação da proposta, o projeto prepara a edição normativa em inglês dos EUA e a tradução brasileira definitiva. A conferência independente de equivalência e a ratificação dos textos finais identificados antecedem a vigência. Quem confere a equivalência deve ser independente da redação e da tradução e distinto do editor e do ratificador. O revisor técnico desimpedido pode fazer o cotejo. Diferença substantiva reabre a deliberação. Prevalece a edição normativa identificada no ato.
 
 O **publicador** arquiva as edições anteriores seguras, datas, decisões e relações de sucessão. Mantém identificadores estáveis e não os recicla. Cada estudo conserva as regras vigentes no seu registro. Uma necessidade superveniente de proteção pode interrompê-lo. Uma migração que altere comparabilidade exige novo protocolo e resultados separados. Sem ato completo ou sem data alcançada, a proposta não rege estudo algum. Na ausência de regra anterior aplicável, não há autorização para emitir classificação oficial sob esta proposta.
 
@@ -124,7 +131,7 @@ Os papéis descritos são funções propostas. Esta edição não nomeia pessoas
 
 | ID | Questão e justificativa | Impacto até a decisão | Autoridade proposta e evidência esperada |
 |---|---|---|---|
-| D1 | Quem exercerá a titularidade institucional, as substituições e as funções externas, inclusive quando o próprio titular tiver interesse? É preciso impedir a escolha do julgador pela parte. | Sem mandato independente, ficam bloqueadas as decisões afetadas, inclusive sobre produto próprio. | Responsável institucional pelo projeto formaliza a constituição inicial por ato público com aceite, competências, impedimentos e sucessão. Na falta de instância desimpedida, adia-se o caso. |
-| D2 | Quais canais, prazos, recursos e garantias de acesso sustentarão registro público, resposta e recurso? Uma equipe pequena precisa de substituição em caso de atraso. | O rito e os prazos sugeridos em H8 não podem ser anunciados como serviço ativo. | Titular e editor científico publicam canais testados, escala de substitutos e decisão sobre prazos. |
-| D3 | Quem custodiará o acervo e por quanto tempo, sob quais licenças e condições de retirada? Um portal disponível hoje não garante preservação. | Distribuição e classificação dependentes ficam bloqueadas sem plano viável e autorizado. | Titular designa curador e aprova plano de preservação, direitos, revisão de acesso e resposta a incidentes. |
-| D4 | Quais edições, transição, selos e critérios operacionais serão adotados? As regras afetam interpretação e comparabilidade. | Minutas sem vigência, sem selos concedidos e sem migração de resultados. | Editor científico e titular, com parecer independente e atos de C12, identificam o texto aprovado, suas traduções e datas. |
+| D1 | Quem assumirá os mandatos, as funções externas e a sucessão independente, inclusive sob impugnação? | Sem composição válida, adiam-se os atos afetados, inclusive os relativos a produto próprio e à adoção de normas. | Responsável institucional desimpedido formaliza a investidura inicial e a sucessão por ato público com competências, aceite, impedimentos e ordem de chamada. Ninguém se investe na própria função. |
+| D2 | Quais canais, recursos, prazos e substitutos garantem acesso efetivo à contestação, à resposta e ao recurso? | Sem ato e prova operacional válidos, bloquear admissão e divulgação oficial de resultados e suspender classificações afetadas. Não anunciar o rito e os prazos propostos em H8 como serviço ativo. | Titular e editor publicam a decisão, a escala, a contingência e as provas dos testes periódicos, inclusive da via reservada e do encaminhamento ao julgador. |
+| D3 | Quem guardará o acervo, sob quais licenças, por quanto tempo e com quais meios de recuperação e retirada? | Distribuição e classificação dependentes ficam bloqueadas sem plano viável e autorizado. | Titular designa curador e aprova plano de direitos, retenção, sucessão, testes de acesso, restauração e recálculo, avisos e resposta a incidentes em todas as cópias. |
+| D4 | Quais edições, transição, critérios operacionais e regimes de validade e revisão dos selos serão adotados? | Minutas sem vigência, sem selos concedidos e sem migração de resultados. | Editor científico e titular habilitados, com parecer independente e atos de C12, identificam edições, equivalência, datas e regras por selo. Adotar uma modalidade de selo não a concede a um estudo. |

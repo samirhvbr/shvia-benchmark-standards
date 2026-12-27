@@ -3,6 +3,12 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.2.0 - consolidate the three phase 0 reviews in the proposed standards
+
+The revised drafts connect each comparison to its observations and weights.
+They spell out who may decide a case and what remains valid after a correction.
+Both drafts remain proposals pending independent audit and owner decisions.
+
 ## 0.1.1 - make the phase 0 review status readable on GitHub
 
 The [phase 0 queue](https://github.com/samirhvbr/shvia-benchmark-standards/tree/0.1.1/.continue)
