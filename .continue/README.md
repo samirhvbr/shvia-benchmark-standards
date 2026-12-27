@@ -1,17 +1,19 @@
 # SHVIA Benchmark · Phase 0
 
-> **Status:** `ACTIVE` · December 27, 2026 · Repository `0.4.0`
+> **Status:** `ACTIVE` · December 27, 2026 · Repository `0.5.0`
 
-**Next step · New independent 0.5-A audit.** The editor addressed all
-[five objections](../docs/phase-0-4.md#responses-to-the-first-audit).
-The new pair is `PROPOSED`. It has no audit verdict or effective date.
+**0.5-A R2 is complete. Human deliberation has not started.**
+The [second audit](../docs/phase-0-5-a-r2.md) found no remaining technical
+blocker in the [five objections](../docs/phase-0-5-a-r2.md#five-objections).
+Both drafts remain `PROPOSED` with no effective date.
 
-| Current proposal | Change to verify |
+| Audited at [`0.4.0`](https://github.com/samirhvbr/shvia-benchmark-standards/tree/21421a6e169b48af5eb59091f24974029202771e) | R2 verdict |
 |---|---|
-| [Constitution `0.4.0-C3`](phase-0/CONSTITUTION.md) | Registration and authorization precede the first attempt even if it produces no output. |
-| [Scientific Handbook `0.4.0-H3`](phase-0/SCIENTIFIC-HANDBOOK.md) | Without a defensible answer key, even a timeout leaves accuracy missing. Observed time and cost still count. |
+| [Constitution `0.4.0-C3`](phase-0/CONSTITUTION.md) | Ready for human deliberation |
+| [Scientific Handbook `0.4.0-H3`](phase-0/SCIENTIFIC-HANDBOOK.md) | Ready for human deliberation |
+| C3 and H3 together | Ready for human deliberation |
 
-[Revision hashes](../docs/phase-0-4.md#revision-identity) · [Audit checklist](phase-0/REVIEW-PLAN.md#05-a-new-audit) · [C12 evidence for 0.5-B](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument)
+[Revision hashes](../docs/phase-0-4.md#revision-identity) · [0.5-B plan](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) · [C12 evidence by instrument](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument)
 
 ## Progress
 
@@ -23,18 +25,16 @@ The new pair is `PROPOSED`. It has no audit verdict or effective date.
 | 0.3 · Governance, impartiality and reproducibility | Verified | `REV03` · The complete copy matches the source digest measured at transfer. |
 | 0.4 · Consolidation | Revised | [Decisions and checks](../docs/phase-0-4.md) · The first edition remains available at `0.2.0`. |
 | 0.5-A · First audit | Completed on C2 and H2 | [Return of the pair](../docs/phase-0-5-a.md) · The verdict applies only to `0.2.0`. |
-| **0.5-A · New audit** | **Pending** | [Verify C3 and H3 together and separately](phase-0/REVIEW-PLAN.md#05-a-new-audit) |
-| 0.5-B · Human deliberation | Not started | [Text decisions await the new audit](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) |
+| 0.5-A · R2 | Completed on C3 and H3 | [Results and limits](../docs/phase-0-5-a-r2.md) · Three optional clarifications remain. |
+| **0.5-B · Human deliberation** | **Not started** | [Check authority and conflicts first](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) |
 
 ## What still needs evidence
 
-The editor recorded decisions for 120/120 actions. Of the 93 marked
-verified, 88 are distinct after removing duplicates. Eight operational
-checks and two claims about past work order remain unconfirmed.
-Five safeguards were already present. Twelve referrals concern D1–D4.
-These are [editorial counts](../docs/phase-0-4.md#coverage). The
-[first audit counts](../docs/phase-0-5-a.md#what-the-auditor-counted)
-describe a different revision.
+R2 found a reasoned disposition for **186/186** independently identified
+actions. It confirmed **93/93** editorial checks (**88/88** distinct).
+[The reconciliation](../docs/phase-0-5-a-r2.md#reconciliation) separates
+eight operational checks and two unverified claims about the order of
+past work from the twelve referrals to four institutional questions.
 
 ## Findings on the original drafts
 

@@ -13,7 +13,8 @@ that lists everything stops being read.
 
 | Document | What it answers |
 |---|---|
-| [Phase 0.4 consolidation, second revision](phase-0-4.md) | How did the editor address the five objections and what does the new audit need to verify? |
+| [Phase 0.5-A R2 audit](phase-0-5-a-r2.md) | Why are C3 and H3 ready for human deliberation, and which claims still need evidence? |
+| [Phase 0.4 consolidation, second revision](phase-0-4.md) | How did the editor address the five objections and which checks did the editor propose for R2? |
 | [First phase 0.5-A audit](phase-0-5-a.md) | Which checks passed on C2 and H2 and why did the pair return for revision? |
 | [Phase 0.1 editorial record](phase-0-1.md) | Which draft bytes identify the review package and what did the editors check? |
 | [versioning.md](versioning.md) | How a version is set and a commit is written. `version.md` is the sole authority and the version is the **first semver in it**; the `X`/`Y`/`Z` criteria **for this project**; `X.Y.Z - description in English` — and the host's convention instead, in a repository we do not own; **[tags and Releases](versioning.md#tags-and-releases)**; what the two git hooks check. |

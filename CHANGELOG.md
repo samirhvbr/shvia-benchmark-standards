@@ -3,6 +3,13 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.5.0 - record the phase 0.5-A R2 audit of the 0.4.0 proposals
+
+The second audit found both proposals and the pair ready for human
+deliberation. The public record explains the five outcomes, the different
+counting methods and the limits of the evidence. The audited texts are
+unchanged. No institutional act follows from this release.
+
 ## 0.4.0 - record the second phase 0.4 consolidation for a fresh audit
 
 The revised register traces the five responses and separates new

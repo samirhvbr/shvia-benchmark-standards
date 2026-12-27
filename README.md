@@ -9,13 +9,12 @@ or model tokens.
 
 ## Current proposals
 
-**The revised pair is ready for a new independent audit.** The
-[consolidation record](docs/phase-0-4.md) explains the five responses,
-including how to score an item with no defensible answer key. The
-[first audit](docs/phase-0-5-a.md) applies only to the earlier pair.
-The [phase 0 queue](.continue/README.md) tracks the next audit and the
-evidence needed for human deliberation. The [original review package](docs/phase-0-1.md)
-remains available.
+**The Constitution and Scientific Handbook are ready for human deliberation,
+separately and together.** The [second audit](docs/phase-0-5-a-r2.md)
+examined the [revised proposals](docs/phase-0-4.md) at `0.4.0`.
+The [first audit](docs/phase-0-5-a.md) covers only the earlier pair.
+The [phase 0 queue](.continue/README.md) tracks the open institutional
+questions. Human deliberation has not started.
 
 - [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.4.0-C3` · `PROPOSED`
 - [Scientific Handbook](.continue/phase-0/SCIENTIFIC-HANDBOOK.md) · `0.4.0-H3` · `PROPOSED`
