@@ -9,15 +9,16 @@ or model tokens.
 
 ## Current proposals
 
-**The independent audit returned the Handbook and the pair to phase 0.4.**
-The Constitution is ready for deliberation on its own. Both drafts remain
-unchanged from `0.2.0`. The [audit summary](docs/phase-0-5-a.md) explains
-the result and the [phase 0 queue](.continue/README.md) tracks the work
-required before a new audit. See the [consolidation record](docs/phase-0-4.md)
-and the [original review package](docs/phase-0-1.md) for the earlier revisions.
+**The revised pair is ready for a new independent audit.** The
+[consolidation record](docs/phase-0-4.md) explains the five responses,
+including how to score an item with no defensible answer key. The
+[first audit](docs/phase-0-5-a.md) applies only to the earlier pair.
+The [phase 0 queue](.continue/README.md) tracks the next audit and the
+evidence needed for human deliberation. The [original review package](docs/phase-0-1.md)
+remains available.
 
-- [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.2.0-C2` · `PROPOSED`
-- [Scientific Handbook](.continue/phase-0/SCIENTIFIC-HANDBOOK.md) · `0.2.0-H2` · `PROPOSED`
+- [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.4.0-C3` · `PROPOSED`
+- [Scientific Handbook](.continue/phase-0/SCIENTIFIC-HANDBOOK.md) · `0.4.0-H3` · `PROPOSED`
 
 Read both working drafts in Brazilian Portuguese. The Constitution assigns
 authority and accountability. The Handbook explains how to evaluate claims

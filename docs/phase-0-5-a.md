@@ -11,7 +11,7 @@ has not started.
 
 The auditor examined [release 0.2.0 at commit `606f2349eeabc25ea43631ac347dcdef762d6293`](https://github.com/samirhvbr/shvia-benchmark-standards/tree/606f2349eeabc25ea43631ac347dcdef762d6293)
 against the [original drafts](phase-0-1.md) and the
-[consolidation record](phase-0-4.md). That record identifies the SHA-256
+[consolidation record](https://github.com/samirhvbr/shvia-benchmark-standards/blob/606f2349eeabc25ea43631ac347dcdef762d6293/docs/phase-0-4.md). That record identifies the SHA-256
 digests of the [Constitution C2](https://github.com/samirhvbr/shvia-benchmark-standards/blob/606f2349eeabc25ea43631ac347dcdef762d6293/.continue/phase-0/CONSTITUTION.md)
 and [Handbook H2](https://github.com/samirhvbr/shvia-benchmark-standards/blob/606f2349eeabc25ea43631ac347dcdef762d6293/.continue/phase-0/SCIENTIFIC-HANDBOOK.md).
 The publication of this summary leaves those files unchanged.
@@ -58,7 +58,7 @@ to the wrong rule, and some blocks contained several changes with a reason
 given for only one. The evidence also left three claims about prior checks
 unconfirmed.
 
-[The correction plan](../.continue/phase-0/REVIEW-PLAN.md#04-corrections)
+[The correction plan](https://github.com/samirhvbr/shvia-benchmark-standards/blob/d1f83a62fde329e9cf1732830632717fef4491a9/.continue/phase-0/REVIEW-PLAN.md#04-corrections)
 tracks three blocking objections, one evidence gap and one editorial
 improvement under AUD05A-001 through AUD05A-005.
 

@@ -4,52 +4,29 @@
 
 [Return to the queue](../README.md) · [Review baseline](../../docs/phase-0-1.md)
 
-The [first 0.5-A audit](../../docs/phase-0-5-a.md) covers the
-[0.4 delivery](../../docs/phase-0-4.md) at `0.2.0`. Use the three-source
-mandates labeled `(1)`. Preserve the original reports and every prior edition.
-
-## 0.4 Corrections
-
-The scientific editor should address each objection in a new revision.
-The decision on a scoring rule remains open.
-
-- [ ] **AUD05A-001 · High, blocking.** Resolve which rule takes precedence
-  when an item lacks a defensible reference and a system fails. Align
-  H2.2, H2.4, H3.1–H3.2, H6.3 and appendices C and D. Test a valid class
-  on only one side, failures on both, abstention, timeout and a valid
-  class without a key. Two readers must agree on counts, bounds, resource
-  use and eligibility in every case.
-- [ ] **AUD05A-002 · Medium, blocking.** Explain each distinct change within
-  shared diff blocks. Cover prior registration even when an attempt has no
-  output, tie handling, exposure, fractional outcomes and interval coverage.
-  Trace each change to a source or an explicit editorial decision.
-- [ ] **AUD05A-003 · Medium, blocking.** Check the meaning of every link in
-  both directions. Distinguish review of conflicting reproductions from
-  badge verification. Locate the group and stratum fields and the rule
-  separating numerical agreement from confirmation of a claim. Reconcile
-  the revised index, evidence and public summary.
-- [ ] **AUD05A-004 · Medium, inconclusive.** Document which version and
-  examples each reader checked, their independence and their results.
-  Supply evidence for prioritization and distinguish editorial rechecks
-  from double readings. Repeat checks or narrow unsupported claims.
-- [ ] **AUD05A-005 · Low, advisory.** Identify the extra requirement within
-  a near-duplicate, point the C06 crosswalk directly to H6.4 and correct
-  test label formatting. Reconcile counts if any entry is split.
-- [ ] Keep the eight operational validations separate. Record revised
-  document IDs, digests, exact commit, open issues and evidence for each
-  disposition. Leave institutional decisions open.
+The [first audit](../../docs/phase-0-5-a.md) applies to `0.2.0`.
+Use the three-source mandates labeled `(1)`. Keep the originals and
+both consolidation records intact.
 
 ## 0.5-A New audit
 
 Use a fresh auditor who took no part in authorship, review or consolidation.
+Identify the exact `0.4.0` commit and check both [draft hashes](../../docs/phase-0-4.md#revision-identity).
 Provide the original reports and baseline first. Share the decisions and
 corrected text after the auditor reconstructs the three inventories.
 
 - [ ] Confirm the exact new revision and check each disposition against
-  the five original objections. Rebuild the forward and reverse links for
-  the whole delivery and reconcile coverage with verified fixes.
+  the [five responses](../../docs/phase-0-4.md#responses-to-the-first-audit).
+  Rebuild the links in both directions. Inspect the actual actor, action,
+  form and evidence at each destination, including editorial changes.
+- [ ] Review the separate reader records and the unresolved historical
+  claims. Reconcile duplicates, decision coverage, verified fixes, eight
+  outstanding operational checks and the D1–D4 referrals.
 - [ ] Repeat the [verification checks](#verification-checks). Include the
-  combined scoring cases above and check for regressions in the examples.
+  cases in G.6 and the additional control with a third scored item.
+  Compare both arms when just one returns a class, when both fail or
+  abstain and when the key is defensible. Check coverage, resource use,
+  bounds and rank eligibility. Recheck the other examples for regressions.
 - [ ] Record a separate verdict for each text and for the pair, including
   `REF_AUDITADA` or the reason it could not be confirmed. Keep the full
   report private. A verdict only applies to the revision examined.
@@ -76,9 +53,50 @@ explicit statements in private minutes and leaves the inputs unchanged.
   Record approval, equivalence, ratification, publication, effective date
   and transition as separate acts with their own evidence.
 
-**Handoff** — minutes identifying the audited version, decisions, reverse
-links, status of each draft and outstanding actions. Keep the minutes in
-draft until the required confirmation is recorded.
+### C12 evidence for each instrument
+
+For each Constitution, Handbook or amendment decision, apply
+[C03](CONSTITUTION.md#c03-competências-e-impedimentos) and
+[C12](CONSTITUTION.md#c12-aprovação-emendas-e-transição) separately.
+Keep a `DEC05B-*` entry for each act with the instrument, revision,
+digest, responsible person, role, date, evidence link and outcome.
+Private minutes alone cannot establish these acts. Mark missing evidence
+as pending and keep the affected decision on hold.
+
+- [ ] Document the mandate, conflicts and substitutions before opening
+  proceedings. The independent technical reviewer, scientific editor
+  and ratifier must be three different people outside the drafting team.
+  If the owner participated in drafting, translation, review, the
+  scientific decision or the equivalence check, identify the independent
+  substitute with a prior mandate and the record of that mandate.
+- [ ] Link the **public consultation** for this exact text, including the
+  rationale, changes, impact assessment, opening date and **comment
+  deadline**. Record the closing evidence before deciding.
+- [ ] Index objections and link **public responses** by ID, including
+  disposition, reasons, dissent and any revision that follows. If no
+  objections arrived, link the public closing record showing that outcome.
+- [ ] Link the **independent technical opinion** on the identified text.
+  Record its author, eligibility, scope, conditions and outstanding issues.
+  Check whether the opinion covers the actual edition before relying on it.
+- [ ] Link the **reasoned scientific editorial decision** for that instrument.
+  Record how it addresses the opinion and objections. Only a favorable
+  decision can move to ratification. Record the eligible owner's or
+  substitute's ratification or reasoned return separately.
+- [ ] After approval of the proposal, identify the normative US English
+  edition and final Brazilian Portuguese translation. Obtain an independent
+  equivalence report from someone outside drafting and translation,
+  distinct from editor and ratifier. The eligible technical reviewer may
+  perform this check. Reopen deliberation over substantive differences.
+- [ ] Record ratification of the exact final texts, public approval act,
+  scope, publication date, nonretroactive effective date and transition
+  plan. Archive safe prior editions and succession links. Preserve the
+  rules attached to existing registrations. A migration that affects
+  comparability needs a new protocol and separate results.
+
+Keep the private minutes in draft until confirmed. Record any missing act,
+return, dissent or deferral, with reverse links to the audited version.
+An incomplete act or a future effective date leaves the text inoperative.
+Approval of a badge policy grants no badge to a study.
 
 ## Verification checks
 

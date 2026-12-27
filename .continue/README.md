@@ -1,21 +1,17 @@
 # SHVIA Benchmark · Phase 0
 
-> **Status:** `ACTIVE` · December 27, 2026 · Repository `0.3.0`
+> **Status:** `ACTIVE` · December 27, 2026 · Repository `0.4.0`
 
-**Return to phase 0.4.** The auditor found that the same failed round
-could count as a zero or as missing when the item has no defensible
-answer key. That choice can change the reported score and rank eligibility.
+**Next step · New independent 0.5-A audit.** The editor addressed all
+[five objections](../docs/phase-0-4.md#responses-to-the-first-audit).
+The new pair is `PROPOSED`. It has no audit verdict or effective date.
 
-| Audited proposal | Phase 0.5-A verdict |
+| Current proposal | Change to verify |
 |---|---|
-| [Constitution `0.2.0-C2`](phase-0/CONSTITUTION.md) | Ready for deliberation on its own |
-| [Scientific Handbook `0.2.0-H2`](phase-0/SCIENTIFIC-HANDBOOK.md) | Return to 0.4 |
-| **Pair** | **Return to 0.4 before joint deliberation** |
+| [Constitution `0.4.0-C3`](phase-0/CONSTITUTION.md) | Registration and authorization precede the first attempt even if it produces no output. |
+| [Scientific Handbook `0.4.0-H3`](phase-0/SCIENTIFIC-HANDBOOK.md) | Without a defensible answer key, even a timeout leaves accuracy missing. Observed time and cost still count. |
 
-[Work to resolve the five objections](phase-0/REVIEW-PLAN.md#04-corrections) · [Audit summary](../docs/phase-0-5-a.md) · [Audited revision](https://github.com/samirhvbr/shvia-benchmark-standards/tree/606f2349eeabc25ea43631ac347dcdef762d6293)
-
-Both proposals remain `PROPOSED`. This release records the audit.
-It leaves the audited texts unchanged.
+[Revision hashes](../docs/phase-0-4.md#revision-identity) · [Audit checklist](phase-0/REVIEW-PLAN.md#05-a-new-audit) · [C12 evidence for 0.5-B](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument)
 
 ## Progress
 
@@ -25,17 +21,20 @@ It leaves the audited texts unchanged.
 | 0.2 · Author assessment | Verified | `AUTO02` · The local copy matches the original. The author cannot independently confirm the drafts. |
 | 0.2 · Science and statistics | Verified | `REV02` · The complete file matches the digest recorded at delivery. |
 | 0.3 · Governance, impartiality and reproducibility | Verified | `REV03` · The complete copy matches the source digest measured at transfer. |
-| **0.4 · Consolidation** | **Reopened** | [Initial record](../docs/phase-0-4.md) · Resolve scoring, traceability and evidence issues |
-| 0.5-A · Independent audit | Completed for `0.2.0` | [Result and counts](../docs/phase-0-5-a.md#what-the-auditor-counted) · [Audit the next revision separately](phase-0/REVIEW-PLAN.md#05-a-new-audit) |
-| 0.5-B · Human deliberation | Not started | [Joint text decisions are on hold](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) |
+| 0.4 · Consolidation | Revised | [Decisions and checks](../docs/phase-0-4.md) · The first edition remains available at `0.2.0`. |
+| 0.5-A · First audit | Completed on C2 and H2 | [Return of the pair](../docs/phase-0-5-a.md) · The verdict applies only to `0.2.0`. |
+| **0.5-A · New audit** | **Pending** | [Verify C3 and H3 together and separately](phase-0/REVIEW-PLAN.md#05-a-new-audit) |
+| 0.5-B · Human deliberation | Not started | [Text decisions await the new audit](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) |
 
-## Audit counts
+## What still needs evidence
 
-The auditor found a reasoned decision for **121/121** reconstructed actions.
-The 0.4 editor grouped those actions into 120 decision rows. No action was
-missing. Of the 95 rows marked verified, **89 were confirmed**, three failed
-and three were inconclusive. After removing duplicate requests, the auditor
-confirmed **83 of 89** distinct fixes. Eight operational checks remain open.
+The editor recorded decisions for 120/120 actions. Of the 93 marked
+verified, 88 are distinct after removing duplicates. Eight operational
+checks and two claims about past work order remain unconfirmed.
+Five safeguards were already present. Twelve referrals concern D1–D4.
+These are [editorial counts](../docs/phase-0-4.md#coverage). The
+[first audit counts](../docs/phase-0-5-a.md#what-the-auditor-counted)
+describe a different revision.
 
 ## Findings on the original drafts
 

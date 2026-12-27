@@ -3,6 +3,15 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.4.0 - record the second phase 0.4 consolidation for a fresh audit
+
+The revised register traces the five responses and separates new
+reader evidence from two unconfirmed claims about the original work
+order. The queue identifies the pair for reexamination. The 0.5-B plan
+now lists the public consultation, responses, independent opinion and
+editorial decision required for each instrument under C12. Both drafts
+remain proposals.
+
 ## 0.4.0 - clarify the evidence trail for authorization and adjudication
 
 The first paired reading identified two details that readers had to infer.
