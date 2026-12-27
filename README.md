@@ -9,7 +9,9 @@ or model tokens.
 
 ## Phase 0.1 drafts
 
-**Independent review is pending.** Use tag `0.1.0` for this pair.
+**The review inputs await verification before consolidation.**
+The [phase 0 queue](.continue/README.md) tracks the three reports and remaining work.
+Use tag `0.1.0` for this pair.
 The [editorial record](docs/phase-0-1.md) gives the SHA-256 digests,
 source limitations and internal checks.
 

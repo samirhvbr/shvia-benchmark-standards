@@ -3,6 +3,13 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.1.1 - organize the phase 0 review queue by source and next step
+
+The queue distinguishes the author's assessment from the two separate
+technical reviews. It identifies the evidence still needed for consolidation,
+the subsequent audit and human deliberation. The two proposals match the
+files in `0.1.0` byte for byte. Their status and the open decisions are unchanged.
+
 ## 0.1.0 - identify the phase 0.1 drafts for independent review
 
 Both Brazilian Portuguese drafts are **PROPOSED and pending approval**.
