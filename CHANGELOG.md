@@ -3,6 +3,15 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.3.0 - record the independent phase 0.5-A audit outcome
+
+The [audit summary](https://github.com/samirhvbr/shvia-benchmark-standards/blob/0.3.0/docs/phase-0-5-a.md)
+returns the Handbook and the draft pair to phase 0.4. The reviewer found
+a scoring ambiguity and gaps in the evidence for some changes. The
+[queue](https://github.com/samirhvbr/shvia-benchmark-standards/tree/0.3.0/.continue)
+tracks the five objections and the conditions for a new audit. Both
+proposals are unchanged from the audited release, `0.2.0`.
+
 ## 0.2.0 - document the phase 0 consolidation for independent audit
 
 The [review record](https://github.com/samirhvbr/shvia-benchmark-standards/blob/0.2.0/docs/phase-0-4.md)

@@ -9,11 +9,12 @@ or model tokens.
 
 ## Current proposals
 
-**Phase 0.4 is ready for independent audit.** The [phase 0 queue](.continue/README.md)
-links to the drafts, the application checks and the work that remains.
-The [consolidation record](docs/phase-0-4.md) identifies the changes in
-release `0.2.0`. The [original review package](docs/phase-0-1.md) remains
-available at tag `0.1.0`.
+**The independent audit returned the Handbook and the pair to phase 0.4.**
+The Constitution is ready for deliberation on its own. Both drafts remain
+unchanged from `0.2.0`. The [audit summary](docs/phase-0-5-a.md) explains
+the result and the [phase 0 queue](.continue/README.md) tracks the work
+required before a new audit. See the [consolidation record](docs/phase-0-4.md)
+and the [original review package](docs/phase-0-1.md) for the earlier revisions.
 
 - [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.2.0-C2` · `PROPOSED`
 - [Scientific Handbook](.continue/phase-0/SCIENTIFIC-HANDBOOK.md) · `0.2.0-H2` · `PROPOSED`

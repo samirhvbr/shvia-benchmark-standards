@@ -4,43 +4,60 @@
 
 [Return to the queue](../README.md) · [Review baseline](../../docs/phase-0-1.md)
 
-Use the three-source versions labeled `(1)` for 0.5-A and 0.5-B. The
-[0.4 handoff](../../docs/phase-0-4.md) identifies the corrected proposals.
-Give the auditor the original inputs first. Hold back the decisions and the
-corrected texts until the auditor has reconstructed the three inventories.
+The [first 0.5-A audit](../../docs/phase-0-5-a.md) covers the
+[0.4 delivery](../../docs/phase-0-4.md) at `0.2.0`. Use the three-source
+mandates labeled `(1)`. Preserve the original reports and every prior edition.
 
-[0.5-A · Independent audit](#05-a-independent-audit) · [0.5-B · Human deliberation](#05-b-human-deliberation)
+## 0.4 Corrections
 
-## 0.5-A Independent audit
+The scientific editor should address each objection in a new revision.
+The decision on a scoring rule remains open.
 
-**Owner of the work** — a new auditor who took no part in drafting,
-reviewing or consolidating the texts. Work read-only, with full coverage.
+- [ ] **AUD05A-001 · High, blocking.** Resolve which rule takes precedence
+  when an item lacks a defensible reference and a system fails. Align
+  H2.2, H2.4, H3.1–H3.2, H6.3 and appendices C and D. Test a valid class
+  on only one side, failures on both, abstention, timeout and a valid
+  class without a key. Two readers must agree on counts, bounds, resource
+  use and eligibility in every case.
+- [ ] **AUD05A-002 · Medium, blocking.** Explain each distinct change within
+  shared diff blocks. Cover prior registration even when an attempt has no
+  output, tie handling, exposure, fractional outcomes and interval coverage.
+  Trace each change to a source or an explicit editorial decision.
+- [ ] **AUD05A-003 · Medium, blocking.** Check the meaning of every link in
+  both directions. Distinguish review of conflicting reproductions from
+  badge verification. Locate the group and stratum fields and the rule
+  separating numerical agreement from confirmation of a claim. Reconcile
+  the revised index, evidence and public summary.
+- [ ] **AUD05A-004 · Medium, inconclusive.** Document which version and
+  examples each reader checked, their independence and their results.
+  Supply evidence for prioritization and distinguish editorial rechecks
+  from double readings. Repeat checks or narrow unsupported claims.
+- [ ] **AUD05A-005 · Low, advisory.** Identify the extra requirement within
+  a near-duplicate, point the C06 crosswalk directly to H6.4 and correct
+  test label formatting. Reconcile counts if any entry is split.
+- [ ] Keep the eight operational validations separate. Record revised
+  document IDs, digests, exact commit, open issues and evidence for each
+  disposition. Leave institutional decisions open.
 
-- [ ] Declare participation and isolation limits. Rebuild each of the three
-  inventories from the original reports and baseline drafts before reading
-  the decisions or corrected text. Record any early exposure.
-- [ ] Identify the exact 0.4 commit from handoff evidence. Compare the
-  original, immediately preceding and corrected revisions. Distinguish
-  unrelated changes and state the limits of any patch-only comparison.
-- [ ] Trace each recommendation through its decision and evidence. Trace
-  every change back to its sources. Check omissions, unsupported closures,
-  duplicates, regressions and discrepancies in the public summary.
-- [ ] Repeat the [verification checks](#verification-checks) independently.
-  For each source, show justified decisions over all reconstructed
-  recommendations, including omissions. Pool counts before dividing. Mark
-  incomplete inventories as indeterminate. A complete inventory with no
-  recommendations has no applicable rate.
-- [ ] Record each objection under `AUD05A-*` with impact, evidence,
-  required action and closure criteria. Separate technical issues from
-  questions that need human authority.
+## 0.5-A New audit
 
-**Handoff** — a private audit report identifying `REF_AUDITADA` by full
-commit SHA or explicitly marking it unconfirmed. Give a verdict for each
-draft and the pair. Return proven defects to 0.4. Where essential evidence
-is missing, explain what would resolve an inconclusive verdict. Only work
-with complete traceability and no technical blockers is ready for deliberation.
+Use a fresh auditor who took no part in authorship, review or consolidation.
+Provide the original reports and baseline first. Share the decisions and
+corrected text after the auditor reconstructs the three inventories.
+
+- [ ] Confirm the exact new revision and check each disposition against
+  the five original objections. Rebuild the forward and reverse links for
+  the whole delivery and reconcile coverage with verified fixes.
+- [ ] Repeat the [verification checks](#verification-checks). Include the
+  combined scoring cases above and check for regressions in the examples.
+- [ ] Record a separate verdict for each text and for the pair, including
+  `REF_AUDITADA` or the reason it could not be confirmed. Keep the full
+  report private. A verdict only applies to the revision examined.
 
 ## 0.5-B Human deliberation
+
+Joint text deliberation awaits a new audit. Planning for roles, access,
+custody and resources can proceed without approving the texts.
 
 **Decision maker** — the competent human authority. The recorder documents
 explicit statements in private minutes and leaves the inputs unchanged.
