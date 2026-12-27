@@ -10,6 +10,14 @@ or model tokens.
 ## Phase 0.1 drafts
 
 - [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.1.0-C1` · `PROPOSED`
+- [Scientific Handbook](.continue/phase-0/SCIENTIFIC-HANDBOOK.md) · `0.1.0-H1` · `PROPOSED`
+
+Read both working drafts in Brazilian Portuguese. The Constitution assigns
+authority and accountability. The Handbook explains how to evaluate claims
+and includes [a worked example](.continue/phase-0/SCIENTIFIC-HANDBOOK.md#g-exemplo-de-recálculo)
+and an [article-by-article evidence matrix](.continue/phase-0/SCIENTIFIC-HANDBOOK.md#h-matriz-de-rastreabilidade).
+Neither text has been approved or entered into force. A normative US English
+edition and a final Brazilian Portuguese translation would follow approval.
 
 ## Related projects
 

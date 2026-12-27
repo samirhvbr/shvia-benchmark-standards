@@ -8,6 +8,7 @@ The phase 0 proposals remain here until a separate adoption decision.
 The working language for the two drafts is Brazilian Portuguese.
 
 - [Constitution](phase-0/CONSTITUTION.md) · `0.1.0-C1` · `PROPOSED`
+- [Scientific Handbook](phase-0/SCIENTIFIC-HANDBOOK.md) · `0.1.0-H1` · `PROPOSED`
 
 ## Record
 

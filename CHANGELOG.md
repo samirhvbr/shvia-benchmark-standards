@@ -3,6 +3,14 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.1.0 - propose auditable study procedures in the Scientific Handbook
+
+The proposed Handbook connects the twelve articles to methods, records,
+decisions and consequences. Six forms and a synthetic support-ticket example
+let a reader trace the calculations without a model or an API. The example
+counts 13 attempts across 12 planned rounds, retaining an interruption for
+resource accounting while scoring its replacement once. No evaluation ran.
+
 ## 0.1.0 - propose a constitution for accountable scientific decisions
 
 The proposed Constitution assigns responsibility for evidence, independent

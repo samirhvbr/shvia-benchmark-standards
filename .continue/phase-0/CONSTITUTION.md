@@ -31,7 +31,7 @@
 
 Quem depende de software precisa saber em que tarefas, condições e limites uma comparação merece confiança. Um resultado desfavorável pode evitar uma decisão ruim. Um estudo inconclusivo pode mostrar onde faltam dados. Ambos têm valor público.
 
-Propomos uma regra comum para as modalidades do SHVIA Benchmark. Cada afirmação deve permitir que outra pessoa identifique quem decidiu, examine a evidência, refaça a conta e conteste a conclusão. A autoridade científica deriva de um procedimento verificável e sujeito a correção. Os artigos abaixo descrevem o regime proposto. O Scientific Handbook descreve como demonstrar seu cumprimento.
+Propomos uma regra comum para as modalidades do SHVIA Benchmark. Cada afirmação deve permitir que outra pessoa identifique quem decidiu, examine a evidência, refaça a conta e conteste a conclusão. A autoridade científica deriva de um procedimento verificável e sujeito a correção. Os artigos abaixo descrevem o regime proposto. O [Scientific Handbook](SCIENTIFIC-HANDBOOK.md) descreve como demonstrar seu cumprimento.
 
 ## C01. Missão e alcance
 
