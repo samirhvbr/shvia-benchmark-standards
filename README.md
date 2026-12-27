@@ -7,6 +7,10 @@ defensive engineering. The goal is to let readers trace a claim to its evidence
 and recalculate official results offline without private systems, API calls
 or model tokens.
 
+## Phase 0.1 drafts
+
+- [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.1.0-C1` · `PROPOSED`
+
 ## Related projects
 
 [LEB (LLM Engineering Benchmark)](https://github.com/samirhvbr/ai-benchmark/blob/863f7b9831eedb26c41c5b3843065b6b27423942/README.md)
