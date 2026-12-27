@@ -3,6 +3,14 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.2.0 - document the phase 0 consolidation for independent audit
+
+The [review record](https://github.com/samirhvbr/shvia-benchmark-standards/blob/0.2.0/docs/phase-0-4.md)
+identifies the revised texts and accounts for all 120 recommendations.
+The [queue](https://github.com/samirhvbr/shvia-benchmark-standards/tree/0.2.0/.continue)
+keeps the independent audit and human decisions open. Operational checks
+still need evidence from future use.
+
 ## 0.2.0 - consolidate the three phase 0 reviews in the proposed standards
 
 The revised drafts connect each comparison to its observations and weights.

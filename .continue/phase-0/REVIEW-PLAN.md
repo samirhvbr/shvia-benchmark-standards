@@ -4,54 +4,12 @@
 
 [Return to the queue](../README.md) · [Review baseline](../../docs/phase-0-1.md)
 
-Use the three-source versions of the planning documents for 0.4, 0.5-A
-and 0.5-B. These are the copies labeled `(1)` in the original set. The
-selection follows their content. The files share a modification date,
-so the suffix alone cannot establish which came first.
+Use the three-source versions labeled `(1)` for 0.5-A and 0.5-B. The
+[0.4 handoff](../../docs/phase-0-4.md) identifies the corrected proposals.
+Give the auditor the original inputs first. Hold back the decisions and the
+corrected texts until the auditor has reconstructed the three inventories.
 
-| Stage | What identifies the selected version | Expected output |
-|---|---|---|
-| [0.4](#04-consolidation) | Tracks `AUTO02`, `REV02` and `REV03` separately | Revised drafts, private matrix and public summary |
-| [0.5-A](#05-a-independent-audit) | Rebuilds all three inventories before reading the decisions | Audit with the exact revision in `REF_AUDITADA` or an explicit indication that it is unconfirmed |
-| [0.5-B](#05-b-human-deliberation) | Checks `REF_AUDITADA` before recording a decision on the text | Private minutes tied to the audited revision |
-
-The earlier variants remain in the editor's archive. The [input checklist](../README.md#before-04)
-tracks the original reports needed to begin.
-
-## 0.4 Consolidation
-
-**Owner of the work** — scientific editor. The first task is to authenticate
-the inputs. Leave the drafts untouched while an essential source is missing,
-ambiguous or subject to unresolved independence concerns.
-
-- [ ] Check tag `0.1.0`, both draft hashes and any changes since that tag.
-  For each complete report, record provenance, date, reviewed revision,
-  digest, verdicts, participation and limits. Separate declarations from
-  facts the editor can verify.
-- [ ] Inventory `REV02` and `REV03` separately before comparing either with
-  `AUTO02`. Include recommendations in caveats and conclusions. Preserve
-  original IDs. Map the author's `REV02-001` to `AUTO02-001` only in the
-  decision matrix. The other reviewer's `REV02-001` keeps its own identity.
-- [ ] Split distinct actions under one finding into stable subitems. Count
-  the finding once and count only its actionable subitems as recommendations.
-  Group related problems under `GRP04-*`. Preserve conflicts and duplicates,
-  including direct links to the primary item. Assess evidence on its merits.
-- [ ] For each recommendation, record the relationship to other items,
-  the reasoned decision, and the implementation status separately. Link each
-  change to its origins and verification evidence under `CONS04-*`. Explain
-  every partial acceptance, rejection, deferral or claim of existing coverage.
-- [ ] Keep both drafts in Brazilian Portuguese and `PROPOSED`. Preserve their
-  history, distinguish the Handbook's appendix H from the private decision
-  matrix, and leave D1–D4 for human deliberation.
-- [ ] Complete the [verification checks](#verification-checks). Reconcile
-  recommendations with justified decisions for each source and in total.
-  Report verified fixes separately. Every recommendation needs a disposition,
-  including open items.
-
-**Handoff** — revised drafts, an identified revision and change history,
-a private decision matrix with its source inventory, and a public English
-summary of publishable decisions and checks. Keep private material out of
-the summary. Give the auditor the three originals separately.
+[0.5-A · Independent audit](#05-a-independent-audit) · [0.5-B · Human deliberation](#05-b-human-deliberation)
 
 ## 0.5-A Independent audit
 
@@ -107,7 +65,7 @@ draft until the required confirmation is recorded.
 
 ## Verification checks
 
-For 0.4 and again for 0.5-A, record the expected and observed result, evidence
+During 0.5-A, record the expected and observed result, evidence
 and remaining uncertainty for each check.
 
 - Review C01–C12, D1–D4, H1–H9, appendices A–H, cross-references and all

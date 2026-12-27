@@ -7,16 +7,16 @@ defensive engineering. The goal is to let readers trace a claim to its evidence
 and recalculate official results offline without private systems, API calls
 or model tokens.
 
-## Phase 0.1 drafts
+## Current proposals
 
-**The review inputs await verification before consolidation.**
-The [phase 0 queue](.continue/README.md) tracks the three reports and remaining work.
-Use tag `0.1.0` for this pair.
-The [editorial record](docs/phase-0-1.md) gives the SHA-256 digests,
-source limitations and internal checks.
+**Phase 0.4 is ready for independent audit.** The [phase 0 queue](.continue/README.md)
+links to the drafts, the application checks and the work that remains.
+The [consolidation record](docs/phase-0-4.md) identifies the changes in
+release `0.2.0`. The [original review package](docs/phase-0-1.md) remains
+available at tag `0.1.0`.
 
-- [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.1.0-C1` · `PROPOSED`
-- [Scientific Handbook](.continue/phase-0/SCIENTIFIC-HANDBOOK.md) · `0.1.0-H1` · `PROPOSED`
+- [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.2.0-C2` · `PROPOSED`
+- [Scientific Handbook](.continue/phase-0/SCIENTIFIC-HANDBOOK.md) · `0.2.0-H2` · `PROPOSED`
 
 Read both working drafts in Brazilian Portuguese. The Constitution assigns
 authority and accountability. The Handbook explains how to evaluate claims
