@@ -3,6 +3,13 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.4.0 - clarify the evidence trail for authorization and adjudication
+
+The first paired reading identified two details that readers had to infer.
+Form A now specifies how to link the later authorization without changing
+the registered protocol. Form D records its ID and time. The J1 example
+gives both initial votes on the four uncontested items.
+
 ## 0.4.0 - make authorization precede even a first attempt without output
 
 C3 and H3 require dated registration and authorization before an official

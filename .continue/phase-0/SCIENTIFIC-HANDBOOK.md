@@ -423,12 +423,12 @@ Os apêndices A a F são modelos preenchíveis. Substitua cada `…`, repita as 
 
 Registrar também declaração negativa e confirmação sem mudança. Identificar a fonte, valor ou faixa e condições do crédito, momento da oferta, influência possível e resposta pública segura a cada pressão, inclusive informal. A declaração de quem atua não decide o próprio impedimento.
 
-Em A, congele antes da coleta as regras, os campos e as provas já disponíveis. Registre os fatos futuros, como votos, ativação e estimativas, em B–E vinculados à versão de A, sem sobrescrever o protocolo.
+Em A, congele antes da coleta as regras, os campos e as provas já disponíveis. Registre os fatos futuros, como votos, ativação e estimativas, em B–E vinculados à versão de A, sem sobrescrever o protocolo. Ao autorizar o início, o editor registra o ato separadamente pela chave e versão do protocolo depositado. O autor transcreve em D o ID e a hora UTC desse ato.
 
 | Campo | Preenchimento |
 |---|---|
 | Mandato e objeto | Estudo … · origem … · modalidade … · finalidade … · questão … · população, local e período … |
-| Autoridade | Constituição e Handbook aplicáveis … · vigência e atos … · protocolo e versão … · registro público, data, resumo e prova de anterioridade … · ID e hora da autorização após registro e parecer prévio, antes da primeira tentativa e de qualquer observação oficial … |
+| Autoridade | Constituição e Handbook aplicáveis … · vigência e atos … · protocolo e versão … · registro público, data, resumo e prova de anterioridade … · chave do estudo para vincular o futuro ato de início … |
 | Pessoas e interesses | Funções e substitutos … · vínculos, conflitos, créditos e financiamento … · independência e impedimentos … · produto próprio e designações externas … |
 | Condições de abertura | D1 e D2 … · titulares e suplentes habilitados … · canais comum e reservado … · teste datado de recebimento, encaminhamento, recurso e substituição … · contingência, falha e reteste … · plano D3 em B … |
 | Alegação primária | ID … · hipótese nula e alternativa ou finalidade descritiva … · parâmetro … · desfecho … · direção … · comparador … · margem prática e justificativa … |
@@ -489,7 +489,7 @@ Manter uma linha por ID do teto em cada braço, inclusive reservas inativas. Lig
 |---|---|
 | Identificação pública | Estudo e revisão … · modalidade e origem … · mandato … · registros de protocolo e inventário … · cronologia e encerramento … |
 | Responsabilidade | Autoria e contribuições … · interesses, financiamento e créditos … · pareceres, respostas e decisões … |
-| Admissão e divulgação | Prova vigente de canais e contingência … · rol inicial, convites, condições, recusas, desvios e seleção final … · ato de início … · data prevista e realizada ou aviso, pressão, decisão, cobrança, histórico e próxima atualização … |
+| Admissão e divulgação | Prova vigente de canais e contingência … · rol inicial, convites, condições, recusas, desvios e seleção final … · chave do estudo e versão imutável de A … · ID e hora da autorização após registro e parecer prévio, antes da primeira tentativa e de qualquer observação oficial … · data prevista e realizada ou aviso, pressão, decisão, cobrança, histórico e próxima atualização … |
 | Cobertura | População e janela … · elegíveis e excluídos por motivo … · grupos independentes … · rodadas planejadas, pontuadas e ausentes … · tentativas interrompidas e repostas … |
 | Reconciliação por braço | Teto … = inativas … + devidas … · devidas … = pontuadas … + ausentes sem … e com tentativa … · dessas ausentes, quantas por falta de gabarito em cada categoria, inclusive falhas sem zero … · rodadas tentadas, cobertura da acurácia, pares avaliáveis e cobertura por recurso … · prova do gatilho … · alvo atingido … · recursos observados, lacunas e subtotais … |
 | Qualidade da evidência | Gabarito e discordâncias … · exposição … · validação … · desvios … · intervenção humana … · limitações de atribuição e de generalização … |
@@ -611,7 +611,7 @@ I1 exclui X03a apenas da pontuação, conserva 1 s e R$ 0,02 e mantém uma únic
 
 Estes exercícios são independentes de SUP-1. Os códigos, datas, julgamentos e comprovantes são inventados. Não registram pessoas habilitadas ou operações reais.
 
-**Arbitragem J1.** Regra r1, maioria após voto individual, com divulgação de todas as alternativas defensáveis. Em 01/06/2026 UTC, a ordem de chamada fictícia 1, 2, 3 resultou em U, V e W, externos, distintos e sem participação no estudo ou interesse declarado. Declarações negativas v1 às 08h e confirmações sem mudança às 08h55 para U e V, 09h15 e 09h35 para W, antes do voto e da arbitragem. O editor desimpedido E1 conferiu cada declaração antes do respectivo ato e registrou a habilitação. Sem crédito, pressão, recusa ou substituição. Nos itens 1 a 4 a referência consensual A, C, A, C dá dois acertos a cada braço (P sempre A e Q sempre C). Nos itens 5 e 6, pedidos duplos sem prioridade explícita, r1 admite classificar pelo primeiro pedido (acesso) ou pela providência final (cobrança).
+**Arbitragem J1.** Regra r1, maioria após voto individual, com divulgação de todas as alternativas defensáveis. Em 01/06/2026 UTC, a ordem de chamada fictícia 1, 2, 3 resultou em U, V e W, externos, distintos e sem participação no estudo ou interesse declarado. Declarações negativas v1 às 08h e confirmações sem mudança às 08h55 para U e V, 09h15 e 09h35 para W, antes do voto e da arbitragem. O editor desimpedido E1 conferiu cada declaração antes do respectivo ato e registrou a habilitação. Sem crédito, pressão, recusa ou substituição. Nos itens 1 a 4, U votou A, C, A, C às 09h e V votou A, C, A, C às 09h05. Sem divergência, W não votou nesses itens. A referência consensual A, C, A, C dá dois acertos a cada braço (P sempre A e Q sempre C). Nos itens 5 e 6, pedidos duplos sem prioridade explícita, r1 admite classificar pelo primeiro pedido (acesso) ou pela providência final (cobrança).
 
 | Item | U, 09h | V, 09h05 | W, 09h20 | Decisão de W, 09h40 | Saídas P e Q |
 |---|---|---|---|---|---|
