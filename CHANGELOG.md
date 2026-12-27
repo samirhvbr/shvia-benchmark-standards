@@ -3,6 +3,18 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.1.0 - identify the phase 0.1 drafts for independent review
+
+Both Brazilian Portuguese drafts are **PROPOSED and pending approval**.
+This release has no normative effect. Independent review in phase 0.2
+has not started. Use the commit tagged `0.1.0` for both files. The editorial
+record in `docs/phase-0-1.md` identifies their revisions and SHA-256 digests.
+
+Editorial checks covered an in-house product, a discontinued model, a
+published error and a conflicting reproduction. The worked example was
+recalculated from its individual rows. These checks confer no certification
+and replace no independent assessment.
+
 ## 0.1.0 - propose auditable study procedures in the Scientific Handbook
 
 The proposed Handbook connects the twelve articles to methods, records,

@@ -9,6 +9,10 @@ or model tokens.
 
 ## Phase 0.1 drafts
 
+**Independent review is pending.** Use tag `0.1.0` for this pair.
+The [editorial record](docs/phase-0-1.md) gives the SHA-256 digests,
+source limitations and internal checks.
+
 - [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.1.0-C1` · `PROPOSED`
 - [Scientific Handbook](.continue/phase-0/SCIENTIFIC-HANDBOOK.md) · `0.1.0-H1` · `PROPOSED`
 

@@ -13,6 +13,7 @@ that lists everything stops being read.
 
 | Document | What it answers |
 |---|---|
+| [Phase 0.1 editorial record](phase-0-1.md) | Which draft bytes identify the review package and what did the editors check? |
 | [versioning.md](versioning.md) | How a version is set and a commit is written. `version.md` is the sole authority and the version is the **first semver in it**; the `X`/`Y`/`Z` criteria **for this project**; `X.Y.Z - description in English` — and the host's convention instead, in a repository we do not own; **[tags and Releases](versioning.md#tags-and-releases)**; what the two git hooks check. |
 | [decisions.md](decisions.md) | **ADRs** — the chronological record of what was decided here and why, so it is not re-litigated. |
 | [security.md](security.md) | The normative security document. In a conflict with any other document, it wins. |
@@ -20,7 +21,7 @@ that lists everything stops being read.
 | [repodocs.md](repodocs.md) | **What in this repository came from the fleet standard, and where each piece lives.** The map of the relationship: what travels out of repodocs by copy, what by stamp, and what is only ever linked; the manifest of files and what is lost when one is missing; how to bring an existing repository in; how a fleet rule reaches this one. |
 
 Scientific proposals stay in [the queue](../.continue/README.md) until adoption.
-This index currently covers repository maintenance only.
+This index covers repository maintenance and dated editorial records.
 
 ## The norm
 
