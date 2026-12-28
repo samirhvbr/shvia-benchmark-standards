@@ -9,12 +9,17 @@ or model tokens.
 
 ## Current proposals
 
-**The Constitution and Scientific Handbook are ready for human deliberation,
-separately and together.** The [second audit](docs/phase-0-5-a-r2.md)
-examined the [revised proposals](docs/phase-0-4.md) at `0.4.0`.
-The [first audit](docs/phase-0-5-a.md) covers only the earlier pair.
-The [phase 0 queue](.continue/README.md) tracks the open institutional
-questions. Human deliberation has not started.
+**Phase 0.5-B is in progress.** As of December 28, 2026, 27 of the 42
+agenda items have proposals pending validation. Read the
+[questions and working proposals](.continue/phase-0/DELIBERATION.md)
+or see [what comes next](.continue/README.md). The minutes remain
+private. No public consultation has opened.
+
+The AI-assisted [second audit](docs/phase-0-5-a-r2.md) found the
+[revised proposals](docs/phase-0-4.md) at `0.4.0` ready for deliberation,
+individually and together. The [first audit](docs/phase-0-5-a.md) also
+used AI assistance and covered only the earlier pair. Each instrument
+still requires an independent human technical opinion under C12.
 
 - [Constitution](.continue/phase-0/CONSTITUTION.md) · `0.4.0-C3` · `PROPOSED`
 - [Scientific Handbook](.continue/phase-0/SCIENTIFIC-HANDBOOK.md) · `0.4.0-H3` · `PROPOSED`

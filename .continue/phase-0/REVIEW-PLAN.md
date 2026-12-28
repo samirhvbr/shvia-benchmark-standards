@@ -1,6 +1,6 @@
 # Phase 0.5-B agenda
 
-> **Status:** `PROPOSED` · December 27, 2026 · Preparation only · Deliberation has not started
+> **Status:** `PROPOSED` · December 28, 2026 · Private deliberation in progress
 
 [Phase 0 queue](../README.md) · [Audit outcome](../../docs/phase-0-5-a-r2.md) · [Open questions](#05-b-human-deliberation) · [Evidence by instrument](#c12-evidence-for-each-instrument)
 
@@ -14,9 +14,25 @@ is preserved with the audited submission.
 
 ## 0.5-B Human deliberation
 
-**First item when convened — establish who has authority to act.**
-No appointment, consultation or approval is recorded here. All questions
-remain open. The three technical verdicts leave the human procedure intact.
+**27 of 42 agenda items have proposals pending validation.** This count
+uses one entry per agenda ID, including items with partial responses.
+All institutional decisions and formal acts remain pending.
+
+[Read the questions and working proposals by ID](DELIBERATION.md) · [Next question](DELIBERATION.md#next-question)
+
+| Agenda IDs | Scope | Discussion status |
+|---|---|---|
+| 001–015 | Institutional questions and seal policies | Proposals pending validation |
+| 016–018 | Optional editorial clarifications | Proposals pending validation. Audited texts unchanged. |
+| 019–026 | Consultations, objections and technical opinions for each instrument | Procedures proposed. Neither consultation has opened. |
+| 027 | Scientific editorial decision for the Constitution | Procedure proposed. No decision issued. |
+| **028** | **Scientific editorial decision for the Handbook** | **Next question.** The proposed procedure awaits a response. |
+| 029–042 | Proposal decisions, final editions, ratification and transition | Awaiting discussion |
+
+Before either public process can begin, document the appointing authority,
+mandates, substitutions and conflicts of interest. The
+[C12 checklist](#c12-evidence-for-each-instrument) tracks the evidence
+needed for each act separately.
 
 Use the [audited commit](https://github.com/samirhvbr/shvia-benchmark-standards/tree/21421a6e169b48af5eb59091f24974029202771e)
 `21421a6e169b48af5eb59091f24974029202771e` and [file digests](../../docs/phase-0-4.md#revision-identity).
@@ -58,7 +74,7 @@ edition starts without seals.
   official origin, disclosure of every start, evidence per operation and
   edition, and receipts for corrections and notices. A policy decision
   cannot establish performance.
-- Keep any future human statements in private draft minutes. Record the
+- Keep human statements in private draft minutes. Record the
   authority, options, reasons, conditions, evidence, date and effect under
   each ID. Keep source links in both directions. Preserve partial answers,
   dissent and previous revisions. Treat statements with unverified authority

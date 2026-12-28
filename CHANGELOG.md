@@ -3,6 +3,14 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.5.1 - summarize phase 0.5-B proposals through DEC05B-027
+
+The public queue now summarizes the questions and working proposals for
+27 of 42 agenda items as of December 28, 2026. Each awaits validation.
+The next question concerns how the scientific editor would assess the
+Handbook. Both audited drafts are unchanged. No public consultation has
+opened and neither instrument has been approved.
+
 ## 0.5.0 - prepare the phase 0.5-B agenda for human deliberation
 
 The queue now separates authority, access and appeals, preservation and
