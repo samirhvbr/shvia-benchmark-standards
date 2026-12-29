@@ -1,18 +1,18 @@
 # SHVIA Benchmark · Phase 0
 
-> **Status:** `ACTIVE` · December 28, 2026 · Repository `0.5.1`
+> **Status:** `ACTIVE` · December 29, 2026 · Repository `0.5.2`
 
-**0.5-B is in progress.** The private discussion has covered 27 of 42
-agenda items. All proposals await validation. Both drafts remain
-`PROPOSED` with no effective date.
+**The preliminary round covered 42 of 42 items. Phase 0.5-B remains open.**
+All proposals await validation. [Items 029 and 030](phase-0/DELIBERATION.md#approval-and-final-editions) propose deferring
+approval of the Constitution and Handbook until each meets its own
+requirements. Both drafts remain `PROPOSED` with no effective date.
 
-[Read the 27 questions and working proposals](phase-0/DELIBERATION.md) · [See the remaining steps](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument)
+[All 42 proposals](phase-0/DELIBERATION.md) · [Outstanding work](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) · [C12 records](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument)
 
-**Next question · DEC05B-028.** How should the scientific editor evaluate
-the Handbook, address conflicting opinions and document the reasons for
-the decision? The discussion concerns the procedure. The decision itself
-requires an eligible editor, the consultation record and an independent
-human technical opinion.
+**Next step · D1.** Identify the external institution that could
+select the founding commission. Document the source, scope, duration and
+acceptance of its mandate, then verify independence and conflicts before
+appointments. No one has been appointed. Neither consultation has opened.
 
 | Audited at [`0.4.0`](https://github.com/samirhvbr/shvia-benchmark-standards/tree/21421a6e169b48af5eb59091f24974029202771e) | R2 verdict |
 |---|---|
@@ -33,9 +33,22 @@ human technical opinion.
 | 0.4 · Consolidation | Revised | [Decisions and checks](../docs/phase-0-4.md) · The first edition remains available at `0.2.0`. |
 | 0.5-A · First audit | Completed on C2 and H2 | [Return of the pair](../docs/phase-0-5-a.md) · The verdict applies only to `0.2.0`. |
 | 0.5-A · R2 | Completed on C3 and H3 | [Results and limits](../docs/phase-0-5-a-r2.md) · Three optional clarifications remain. |
-| **0.5-B · Human deliberation** | **In progress** | [Items 001–027 have proposals pending validation](phase-0/DELIBERATION.md). Items 028–042 await responses. |
+| **0.5-B · Human deliberation** | **Preliminary round complete** | [All 42 items](phase-0/DELIBERATION.md) have proposals. Confirmation of the private minutes, validation and formal action remain pending. |
 
 ## What still needs evidence
+
+| Pending work | What would resolve it |
+|---|---|
+| [Four institutional questions](phase-0/REVIEW-PLAN.md#institutional-questions) | Document authority and independence, test access and appeals, authorize stewardship, and validate the scientific and adoption rules. |
+| [Two historical claims and eight operational checks](phase-0/REVIEW-PLAN.md#evidence-outside-the-vote) | Establish the order of earlier work from dated records. Demonstrate each operation separately when authorized. |
+| [Three optional clarifications](phase-0/DELIBERATION.md#editorial-proposals) | Validate each suggestion before considering a future edit. None has been applied. |
+| [24 formal C12 records](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument) | Supply 12 records for each instrument, from consultation through transition. All remain pending. |
+
+Confirming the private minutes would establish what was proposed. Adoption
+requires a separate process for each instrument. No study, ranking or seal
+has been authorized through this discussion.
+
+## Audit coverage
 
 The AI-assisted R2 audit reported a reasoned disposition for **186/186**
 actions identified in the private assessments. It confirmed **93/93**
@@ -56,16 +69,6 @@ declarations support separate work, with limits on provable isolation.
 | `AUTO02` | Favorable with reservations | Revision needed | 0 | 3 | 3 | 1 | 7 |
 | `REV02` | Favorable | Revision needed | 0 | 2 | 3 | 1 | 6 |
 | `REV03` | Revision needed | Revision needed | 0 | 7 | 5 | 1 | 13 |
-
-## Open decisions
-
-[D1–D4](phase-0/CONSTITUTION.md#decisões-institucionais-pendentes) cover
-appointments and conflicts, access and appeals, stewardship, and adoption.
-All four remain open. The initial mandate, appointments and conflicts
-of interest still require documentation before either consultation can
-open. Publication alone grants no mandate, seal or effective date.
-Work on the normative US English edition and final Brazilian Portuguese
-translation awaits approval of each proposal.
 
 ## Maintaining this queue
 

@@ -3,6 +3,17 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.5.2 - summarize all 42 phase 0.5-B proposals and outstanding evidence
+
+The preliminary discussion covered all 42 agenda items. The proposals
+call for deferring approval of each instrument until its requirements
+are met. Phase 0.5-B remains open. The next step is to establish who
+can appoint the independent founding commission.
+
+The public queue lists the outstanding institutional decisions, evidence
+and 12 formal records per instrument. The audited C3 and H3 drafts are
+unchanged. Neither instrument has been approved or taken effect.
+
 ## 0.5.1 - summarize phase 0.5-B proposals through DEC05B-027
 
 The public queue now summarizes the questions and working proposals for

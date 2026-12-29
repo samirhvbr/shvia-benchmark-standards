@@ -1,11 +1,17 @@
 # Phase 0.5-B working proposals
 
-> **Status:** `PROPOSED` · December 28, 2026 · 27 of 42 agenda items discussed
+> **Status:** `PROPOSED` · December 29, 2026 · 42 of 42 agenda items discussed
 
-**Next up is [DEC05B-028](#next-question).** All 27 proposals below await
-validation. The count includes partial responses and counts each agenda ID
-once. No one has been appointed, no public consultation has opened and
-neither instrument has been approved.
+**The preliminary round is complete. All 42 proposals await validation.**
+The discussion produced 54 responses. Item 002 accounts for 13 partial
+responses on roles and safeguards. Each other item has one response.
+No one has been appointed, no public consultation has opened and neither
+instrument has been approved.
+
+**The proposed course is to defer both approvals.** Each text needs its own
+consultation, independent human review, favorable scientific decision and
+express approval. The [first unresolved issue](REVIEW-PLAN.md#institutional-questions)
+is the authority to select the founding commission.
 
 This public summary groups the questions by topic. The minutes, original
 prompts and full assessments remain private. The discussion concerns the
@@ -15,6 +21,8 @@ The [agenda](REVIEW-PLAN.md#c12-evidence-for-each-instrument) lists the
 evidence still required for each formal act.
 
 [People and access](#people-and-access) · [Evidence and study design](#evidence-and-study-design) · [Seals](#seals) · [Editorial proposals](#editorial-proposals) · [Public review](#public-review)
+
+[Approval and final editions](#approval-and-final-editions) · [Ratification and publication](#ratification-and-publication) · [Effective dates and transition](#effective-dates-and-transition)
 
 ## People and access
 
@@ -100,15 +108,57 @@ No consultation deadline is running.
 | DEC05B-023 | How would C3 objections be answered? | Give each submission an ID. Group only equivalent objections, explain each outcome publicly and retain minority views and links to changes. Document any absence of objections. |
 | DEC05B-024 | How would H3 objections be answered? | Group only technically equivalent objections. Preserve individual IDs, dissent and links to changes. Explain effects on methods, statistics, comparability and reproducibility. Document any absence of objections. |
 | DEC05B-025 | Who would review C3? | One qualified independent human reviewer would examine the exact text, objections, responses and institutional effects. Require additional opinions for material gaps. |
-| DEC05B-026 | Who would review H3? | Two independent reviewers would cover scientific methods and statistics, and engineering, execution and reproducibility. Each would issue a dated opinion. Unresolved material disagreement would require further independent assessment. |
+| DEC05B-026 | Who would review H3? | Two independent human reviewers would cover scientific methods and statistics, and engineering, execution and reproducibility. Each would issue a dated opinion. Unresolved material disagreement would require further independent assessment. |
 | DEC05B-027 | How would the editor decide on C3? | An eligible editor outside drafting, review and ratification would address the evidence and dissent point by point. The editor could issue a favorable decision, return the text for changes or hold it for insufficient evidence. Silence grants no approval. |
+| DEC05B-028 | How would the editor decide on H3? | Apply the same independence and decision rules to the exact H3 revision. Address both opinions, objections and responses. Explain findings on methods, statistics, engineering and execution, reproducibility, and compatibility with C3. Give one reasoned conclusion. Seek clarification or further independent review of material disagreements. Unresolved material issues block approval. |
 
-## Next question
+## Approval and final editions
 
-**DEC05B-028 · How should the scientific editor assess H3?** The open
-choice is whether to give one overall explanation or document separate
-findings on methodology, statistics, engineering and reproducibility.
-The formal decision still requires the record of responses to objections
-and sufficient independent technical review.
+The proposed deferrals leave both texts open for a later decision by an
+eligible authority. Meeting the prerequisites would allow reconsideration.
+Approval would still require an express decision on the exact revision.
 
-[Continue with the agenda for items 029–042](REVIEW-PLAN.md#c12-evidence-for-each-instrument) · [Return to the queue](../README.md)
+| ID | Question | Working proposal |
+|---|---|---|
+| DEC05B-029 | When could C3 be considered for approval? | Defer until independent authority is established, consultation has closed, objections have public responses, an independent human opinion is available and the scientific editor has issued a favorable decision. |
+| DEC05B-030 | When could H3 be considered for approval? | Defer until the same five prerequisites are met for H3, with both technical opinions. Also verify compatibility with the Constitution and its transition rules. |
+| DEC05B-031 | How would the final Constitution editions be identified? | After approval, map the normative US English edition and final Brazilian Portuguese translation to the approved text. Preserve article and clause IDs. Record authors, translators, versions, dates, commits and SHA-256 digests. |
+| DEC05B-032 | What additional controls would the Handbook need? | Apply the same identification process to sections, tables, forms and appendices. Preserve formulas, variables, units, statistical criteria, rounding rules and examples. Document notation changes between languages. |
+| DEC05B-033 | How would the Constitution editions be compared? | An independent bilingual specialist would compare every clause, including duties, powers, rights, prohibitions and exceptions. Document differences in a dated report. Seek a second specialist for material disagreements. |
+| DEC05B-034 | How would the Handbook editions be compared? | Add scientific and statistical checks, including denominators and rounding. Recalculate every numerical example in both editions and compare results and conclusions. Document differences and obtain further independent review when material. |
+
+For either instrument, correct editorial discrepancies and repeat the
+comparison. Substantive differences require a return to phase 0.4, another
+0.5-A audit and a new decision on the revised text.
+
+## Ratification and publication
+
+The following items describe future acts. A repository release of this
+summary carries no authority to adopt either instrument.
+
+| ID | Question | Working proposal |
+|---|---|---|
+| DEC05B-035 | Who could ratify the final Constitution texts? | An eligible officeholder or independent substitute with a prior mandate would verify all earlier C12 steps and both files by commit and SHA-256. Exclude anyone involved in drafting, translation, review, scientific decision or equivalence checks. Sign and date an express ratification or a reasoned return for corrections, identifying scope and transition plan. |
+| DEC05B-036 | What else would ratification of the Handbook require? | Apply the same independence and documentation checks. Verify documentary and mathematical equivalence and compatibility with the Constitution. Require an express decision on the exact files. |
+| DEC05B-037 | How would the Constitution be published? | After ratification, publish on shvia.org as the official source and simultaneously in a versioned GitHub release. Provide both editions freely without sign-in, the approval and ratification record, authorities, versions, commits, digests, scope, dates and transition plan. Preserve safe prior editions and succession links. |
+| DEC05B-038 | What would the Handbook publication include? | Use the same channels and records. Include the formulas, tables, worked examples, forms, appendices and traceability matrix for that exact edition. |
+
+## Effective dates and transition
+
+The proposed effective dates are separate from the comment periods in
+items 021 and 022. No official publication has occurred and none of these
+periods has started. The proposed intervals add detail to C12.
+
+| ID | Question | Working proposal |
+|---|---|---|
+| DEC05B-039 | When would the Constitution take effect? | Set the effective time 30 calendar days after complete official publication following ratification. Record the UTC date and time, authority, scope and applicable edition for new studies. Preserve the rules in force at each earlier registration. |
+| DEC05B-040 | When would the Handbook take effect? | Use the later of two dates — 30 calendar days after the Handbook's own official publication or the effective date of the corresponding Constitution. Record the UTC time, authority, scope and compatible versions. No retroactive changes. |
+| DEC05B-041 | What happens to studies under earlier Constitution editions? | Preserve the rules at registration. Require reasons, authorization and a record for each permitted migration. Archive safe editions with permanent IDs and succession history. New protection needs may interrupt a study. |
+| DEC05B-042 | How would a Handbook migration be assessed? | Document scientific and statistical impacts, version differences and authorization. Preserve original inputs, methods, artifacts and results subject to rights and protection duties. Keep a public history of safe editions. |
+
+For both instruments, a change affecting comparability would require a
+new protocol and separate results. The Handbook proposal also calls for
+a separate comparison group. No seal, approval or ranking would transfer
+automatically.
+
+[Outstanding evidence](REVIEW-PLAN.md#evidence-outside-the-vote) · [C12 records by instrument](REVIEW-PLAN.md#c12-evidence-for-each-instrument) · [Return to the queue](../README.md)

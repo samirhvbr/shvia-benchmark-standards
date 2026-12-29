@@ -1,8 +1,8 @@
 # Phase 0.5-B agenda
 
-> **Status:** `PROPOSED` · December 28, 2026 · Private deliberation in progress
+> **Status:** `PROPOSED` · December 29, 2026 · Preliminary round complete, validation pending
 
-[Phase 0 queue](../README.md) · [Audit outcome](../../docs/phase-0-5-a-r2.md) · [Open questions](#05-b-human-deliberation) · [Evidence by instrument](#c12-evidence-for-each-instrument)
+[Phase 0 queue](../README.md) · [Audit outcome](../../docs/phase-0-5-a-r2.md) · [Working proposals](DELIBERATION.md) · [Evidence by instrument](#c12-evidence-for-each-instrument)
 
 ## 0.5-A New audit
 
@@ -14,25 +14,28 @@ is preserved with the audited submission.
 
 ## 0.5-B Human deliberation
 
-**27 of 42 agenda items have proposals pending validation.** This count
-uses one entry per agenda ID, including items with partial responses.
-All institutional decisions and formal acts remain pending.
+**All 42 items have working proposals. Phase 0.5-B remains open.**
+The [preliminary discussion](DELIBERATION.md) covered the whole agenda.
+The draft minutes still need confirmation. Identify who has authority to
+confirm them and check the proposed terms against the individual responses.
+Keep both the minutes and the responses private. Each institutional
+decision still requires its own evidence.
 
-[Read the questions and working proposals by ID](DELIBERATION.md) · [Next question](DELIBERATION.md#next-question)
+**Before appointments.** Establish which external institution could select
+the founding commission and document its mandate. Before either consultation
+opens, verify appointments, acceptance, conflicts and substitution rules.
+Prepare a separate scope and impact statement for each instrument.
 
-| Agenda IDs | Scope | Discussion status |
-|---|---|---|
-| 001–015 | Institutional questions and seal policies | Proposals pending validation |
-| 016–018 | Optional editorial clarifications | Proposals pending validation. Audited texts unchanged. |
-| 019–026 | Consultations, objections and technical opinions for each instrument | Procedures proposed. Neither consultation has opened. |
-| 027 | Scientific editorial decision for the Constitution | Procedure proposed. No decision issued. |
-| **028** | **Scientific editorial decision for the Handbook** | **Next question.** The proposed procedure awaits a response. |
-| 029–042 | Proposal decisions, final editions, ratification and transition | Awaiting discussion |
+| Agenda IDs | Open work |
+|---|---|
+| [001–015](#institutional-questions) | Establish authority and validate access, stewardship, scientific procedures and seal policies. |
+| [016–018](DELIBERATION.md#editorial-proposals) | Consider the three optional clarifications in a future editorial review. Neither audited draft has changed. |
+| [019–028](DELIBERATION.md#public-review) | Open and close each consultation, answer objections, obtain independent human opinions and record scientific decisions. Neither consultation has opened. |
+| [029–034](DELIBERATION.md#approval-and-final-editions) | The proposed course is to defer both approvals. Each instrument requires express approval before its final language editions can be prepared and compared. |
+| [035–038](DELIBERATION.md#ratification-and-publication) | Ratify the exact final texts or return them with reasons. Only ratified texts may proceed to official publication. |
+| [039–042](DELIBERATION.md#effective-dates-and-transition) | Verify dates and scope, then document each authorized transition. No effective date has been set. |
 
-Before either public process can begin, document the appointing authority,
-mandates, substitutions and conflicts of interest. The
-[C12 checklist](#c12-evidence-for-each-instrument) tracks the evidence
-needed for each act separately.
+[Institutional responsibilities](#institutional-questions) · [Outstanding evidence](#evidence-outside-the-vote) · [C12 checklist](#c12-evidence-for-each-instrument)
 
 Use the [audited commit](https://github.com/samirhvbr/shvia-benchmark-standards/tree/21421a6e169b48af5eb59091f24974029202771e)
 `21421a6e169b48af5eb59091f24974029202771e` and [file digests](../../docs/phase-0-4.md#revision-identity).
@@ -43,19 +46,16 @@ treatment. The Handbook relies on the Constitution for authority.
 
 ### Institutional questions
 
-Twelve referrals from three sources concern [four institutional questions](CONSTITUTION.md#decisões-institucionais-pendentes). Each number below expands to
-a stable ID such as `DEC05B-001`. Each ID reserves a question or a future
-record. No deadline has been set.
+Twelve referrals from three sources concern [four institutional questions](CONSTITUTION.md#decisões-institucionais-pendentes).
+All four remain open. The roles below describe proposed responsibilities.
+No appointments or deadlines are in effect.
 
-| IDs | Open question | Dependency and effect of delay |
+| Scope | Proposed responsibility | Evidence still needed |
 |---|---|---|
-| 001–002 · D1 | What establishes the appointing authority? Who can serve, substitute or hear a challenge? | Establish independent mandates, acceptance, funding, conflicts, external roles and succession before any affected act. No self-appointment. |
-| 003–004 · D2 | Which public and confidential routes, fallback, staffing, retests, deadlines and appeal process are workable? | D1 enables appointments. Compare H8 with justified alternatives. Without tested access through appeal, hold admissions, starts, official results and affected rankings. Preserve protective notices. |
-| 005–006 · D3 | Who holds which rights, for how long and with what resources? How will a second authorized copy, recovery, succession and withdrawal work? | D1 enables stewardship. Choose a viable plan or narrow its scope. Hold dependent distribution and rankings until authorized. |
-| 007–008 · D4 | How should split votes (J1) and conditional waves (O1) affect admissibility and ranking? | Examine blinding, independent arbitration and sensitivity to reversal separately from common triggers, reserves, missing rounds, costs and sequential inference. Hold unsupported comparisons. |
-| 009 · D4 | Which editions, scope, criteria and transition plan should go forward? | Identify dependencies and protect prior registrations. Each instrument needs its own C12 record. There is no automatic migration. |
-| 010–015 · D4 | What duration, review interval, loss, correction, notice and renewal rules apply to each H7 seal? | Consider current conditions separately from dated achievements. No grant follows from selecting a policy. |
-| 016–018 · Optional | Retain the audited wording and records or propose the [three R2 clarifications](../../docs/phase-0-5-a-r2.md#limits-and-follow-up) individually? | Future editorial work only. Leaving these open has no effect on the technical verdict. |
+| D1 · 001–002 | Independent appointing institution | Public authority to act, scope and duration, acceptance, funding, conflicts, external roles, substitution order and succession. No self-appointment. |
+| D2 · 003–004 | Officeholder and scientific editor | Authorized channels, staffing, deadlines, fallback and appeal process. Test delivery through appeal. Without access, hold dependent admissions, starts, results and rankings. Preserve protective notices. |
+| D3 · 005–006 | Officeholder and curator | Designation, rights, resources and a preservation plan covering recovery, transfer, withdrawal and closure. Hold dependent distribution and rankings without adequate evidence. |
+| D4 · 007–015 and 019–042 | Scientific editor and officeholder with independent review | Validate split-vote arbitration and sensitivity checks, conditional rounds and stopping rules, eligibility, transition and each seal policy. Document adoption separately for each instrument. |
 
 H7 covers open methodology (010), open data (011) and available artifacts
 (012) as current conditions. Internal verification (013), independent
@@ -65,20 +65,31 @@ edition starts without seals.
 
 ### Evidence outside the vote
 
-- The [five objections](../../docs/phase-0-5-a-r2.md#five-objections) have
-  no remaining technical blocker. Two claims about past work order remain
-  unverified. Preserve that limitation unless dated records establish them.
-- D3 needs separate demonstrations of lawful reconstruction, independent
-  offline recovery from another copy, transfer to a successor and withdrawal
-  across copies. The other four operational checks concern independent
-  official origin, disclosure of every start, evidence per operation and
-  edition, and receipts for corrections and notices. A policy decision
-  cannot establish performance.
-- Keep human statements in private draft minutes. Record the
-  authority, options, reasons, conditions, evidence, date and effect under
-  each ID. Keep source links in both directions. Preserve partial answers,
-  dissent and previous revisions. Treat statements with unverified authority
-  as proposals pending validation. Silence leaves the question open.
+**Two historical claims.** R2 found no remaining technical blocker among
+the [five earlier objections](../../docs/phase-0-5-a-r2.md#five-objections).
+The reporting issue in the fourth was resolved. The order in which earlier
+scientific and governance findings were addressed remains unverified in
+both cases. Only dated records could establish those sequences.
+
+**Eight operational checks.** Gather evidence when the relevant operation
+is authorized. A policy proposal or a worked example cannot demonstrate
+performance. The first four checks concern stewardship, which remains a
+high priority.
+
+| Check | Who would supply the evidence | What to verify |
+|---|---|---|
+| Reconstruction | Curator | Rights, inventory, intact files or a lawful reconstruction procedure, and a rebuilt environment. |
+| Recovery | Independent third party | Restore a separate authorized copy and recalculate offline without help or the original service. Compare expected and observed results. |
+| Transfer | Curator and successor | Inventory and rights delivered, acceptance recorded, recovery tested by the successor and failures escalated. |
+| Withdrawal | Curator and publisher | Remove controlled copies, prevent restoration, request removal elsewhere and document receipts and limits. |
+| Official origin | Author and editor | Show a prior mandate, chronology and new official data separate from private evaluations. |
+| Disclosure | Editor and publisher | Match every study start to a timely outcome or notice, including refusals, negative results and inconclusive studies. |
+| Execution | Responsible team and reviewer | Document access, dates, attempts, materials, review, outcomes and failures for each operation and edition. |
+| Corrections | Editor and publisher | Trace affected outputs, decisions, notices and receipts through corrections, withdrawals and seal reviews. |
+
+Preserve source links in both directions in the private record. Keep
+partial responses, dissent, evidence and earlier revisions. An unverified
+mandate leaves the corresponding proposal pending.
 
 ### C12 evidence for each instrument
 
@@ -90,8 +101,9 @@ digest, responsible person, role, date, evidence link and outcome.
 Private minutes alone cannot establish these acts. Mark missing evidence
 as pending and keep the affected decision on hold.
 
-Each number below reserves a separate record for one instrument and one
-act. All remain pending.
+**All 24 formal records remain pending.** The 12 rows below each require
+two separate records, one for C3 and one for H3. The numbers refer to
+the same agenda items as the [working proposals](DELIBERATION.md#public-review).
 
 | Act | Constitution C3 | Handbook H3 |
 |---|---|---|
@@ -120,13 +132,16 @@ act. All remain pending.
 - [ ] Index objections and link **public responses** by ID, including
   disposition, reasons, dissent and any revision that follows. If no
   objections arrived, link the public closing record showing that outcome.
-- [ ] Link the **independent technical opinion** on the identified text.
-  Record its author, eligibility, scope, conditions and outstanding issues.
-  Check whether the opinion covers the actual edition before relying on it.
+- [ ] Link the **independent human technical opinions** for the identified
+  text. Record each author's eligibility, scope, conditions and outstanding
+  issues. Verify coverage of the actual edition. The AI-assisted R2 audit
+  cannot fulfill this requirement on its own.
 - [ ] Link the **reasoned scientific editorial decision** for that instrument.
-  Record how it addresses the opinion and objections. Only a favorable
-  decision can move to ratification. Record the eligible owner's or
-  substitute's ratification or reasoned return separately.
+  Record how it addresses the opinions and objections. Only a favorable
+  decision allows consideration of approval.
+- [ ] Record the eligible authority's **express decision on the proposal**.
+  Document approval, a reasoned return or a deferral. Only approval allows
+  work on the final editions. The proposed deferrals still await validation.
 - [ ] After approval of the proposal, identify the normative US English
   edition and final Brazilian Portuguese translation. Obtain an independent
   equivalence report from someone outside drafting and translation,
