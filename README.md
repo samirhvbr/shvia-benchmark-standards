@@ -9,12 +9,13 @@ or model tokens.
 
 ## Current proposals
 
-**Phase 0.5-B remains open.** As of December 29, 2026, the preliminary
-discussion has covered [all 42 agenda items](.continue/phase-0/DELIBERATION.md).
-Every proposal awaits validation, including the proposed deferral of
-approval for both instruments. The [next step](.continue/README.md)
-is to establish who can appoint the independent founding commission.
-Neither public consultation has opened.
+**Phase 0.5-B remains open.** The preliminary discussion covered
+[all 42 agenda items](.continue/phase-0/DELIBERATION.md). The December 30
+[impact summary](docs/phase-0-5-b.md) accounts for the follow-up discussion.
+Six topics still need independent evaluation. The [next steps](.continue/README.md)
+are to establish who can act before the first appointment and assess
+which proposals would require amendments. Phase 0.4 has not reopened.
+Neither public consultation has started.
 
 The AI-assisted [second audit](docs/phase-0-5-a-r2.md) found the
 [revised proposals](docs/phase-0-4.md) at `0.4.0` ready for deliberation,

@@ -3,6 +3,18 @@
 Each heading below matches a commit subject. The newest entry comes first.
 See [versioning](docs/versioning.md) for the release process.
 
+## 0.5.3 - summarize phase 0.5-B findings and scope a possible revision
+
+The follow-up discussion addressed 11 questions and provided guidance
+on six topics that still need independent evaluation. The public record
+explains how the impact analysis counts recurring proposals. The queue
+separates questions about institutional authority from possible changes
+to the scientific texts so reviewers can assess each on its own terms.
+
+Phase 0.5-B remains open. Phase 0.4 has not reopened. The audited drafts
+are unchanged, and the minutes, assessments and working matrices remain
+private.
+
 ## 0.5.2 - summarize all 42 phase 0.5-B proposals and outstanding evidence
 
 The preliminary discussion covered all 42 agenda items. The proposals

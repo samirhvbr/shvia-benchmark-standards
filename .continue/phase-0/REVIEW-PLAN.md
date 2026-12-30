@@ -1,6 +1,6 @@
 # Phase 0.5-B agenda
 
-> **Status:** `PROPOSED` · December 29, 2026 · Preliminary round complete, validation pending
+> **Status:** `PROPOSED` · December 30, 2026 UTC · Clarifications recorded, validation pending
 
 [Phase 0 queue](../README.md) · [Audit outcome](../../docs/phase-0-5-a-r2.md) · [Working proposals](DELIBERATION.md) · [Evidence by instrument](#c12-evidence-for-each-instrument)
 
@@ -21,10 +21,13 @@ confirm them and check the proposed terms against the individual responses.
 Keep both the minutes and the responses private. Each institutional
 decision still requires its own evidence.
 
-**Before appointments.** Establish which external institution could select
-the founding commission and document its mandate. Before either consultation
-opens, verify appointments, acceptance, conflicts and substitution rules.
-Prepare a separate scope and impact statement for each instrument.
+**Before appointments.** Document who can verify eligibility before the
+first officeholder takes office. Identify an independent authority to hear
+challenges to the eligibility of the body that nominates adjudicators.
+That body cannot select the judge of its own case. Establish the separate
+mandate of the institution that would select the founding commission.
+Before either consultation opens, verify appointments, acceptance, conflicts
+and substitution rules.
 
 | Agenda IDs | Open work |
 |---|---|
@@ -44,6 +47,27 @@ institutional matters may proceed once authority is established. A decision
 on one instrument requires evidence that its dependencies permit separate
 treatment. The Handbook relies on the Constitution for authority.
 
+### Scope of a possible revision
+
+**Planning only. Phase 0.4 has not reopened.** The [impact summary](../../docs/phase-0-5-b.md)
+identifies where to start. For each instrument, distinguish a requirement
+that would apply to every study or edition from a choice that the existing
+text leaves to a protocol, appointment or operating plan.
+
+| Review area | Question to settle | Evidence for a scope decision |
+|---|---|---|
+| Constitution · C02–C03 and D1 | Would the proposed appointment and conflict checks create new authority or document an existing duty? | Trace the initial mandate, substitution order and independent challenge route. Identify any act with no qualified decision maker. |
+| Constitution · C11–C12 and Handbook · H1.3 | Which review safeguards would apply to every future edition? | Compare the current adoption procedure with the proposed handling of material disagreements, independent review and reconsideration. Keep a separate record for each instrument. |
+| Handbook · H2.2, H8.2 and example G.5 | Would a required voting rule or a different scope for repeating a judgment change the outcome? | Compare a split vote, three distinct votes and a compromised judgment. Identify affected items, dependent rankings and the evidence needed to restore them. |
+| Handbook · H2.1 and H6.1–H6.2 | Can the team document why a round started or stopped while preserving blinding? | Trace the decision to timely evidence and check what a reader would need to recalculate the published result. |
+| Handbook · H4, H5.3 and H7 | Which duties belong to the custodian and which establish independent reproduction? | Distinguish restoring files, recalculating from them and running the procedure again. Check the effect of an unavailable service and any additional qualification requirements. |
+
+For each proposed change, identify the agenda ID, affected clauses, current
+rule, expected effect and evidence still missing. Record overlaps once and
+retain all source IDs. Flag anything that could alter authority, eligibility,
+rights or results for explicit review. Keep the detailed comparison private.
+Any return to consolidation requires separate authorization.
+
 ### Institutional questions
 
 Twelve referrals from three sources concern [four institutional questions](CONSTITUTION.md#decisões-institucionais-pendentes).
@@ -52,7 +76,7 @@ No appointments or deadlines are in effect.
 
 | Scope | Proposed responsibility | Evidence still needed |
 |---|---|---|
-| D1 · 001–002 | Independent appointing institution | Public authority to act, scope and duration, acceptance, funding, conflicts, external roles, substitution order and succession. No self-appointment. |
+| D1 · 001–002 | Independent authorities with documented mandates | Authority to act before the first appointment, independent challenges, scope and duration, acceptance, funding, conflicts, external roles, substitution order and succession. No self-appointment. |
 | D2 · 003–004 | Officeholder and scientific editor | Authorized channels, staffing, deadlines, fallback and appeal process. Test delivery through appeal. Without access, hold dependent admissions, starts, results and rankings. Preserve protective notices. |
 | D3 · 005–006 | Officeholder and curator | Designation, rights, resources and a preservation plan covering recovery, transfer, withdrawal and closure. Hold dependent distribution and rankings without adequate evidence. |
 | D4 · 007–015 and 019–042 | Scientific editor and officeholder with independent review | Validate split-vote arbitration and sensitivity checks, conditional rounds and stopping rules, eligibility, transition and each seal policy. Document adoption separately for each instrument. |

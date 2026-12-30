@@ -1,12 +1,13 @@
-# Phase 0.5-B working proposals
+# Phase 0.5-B preliminary proposals
 
-> **Status:** `PROPOSED` · December 29, 2026 · 42 of 42 agenda items discussed
+> **Status:** `PROPOSED` · Preliminary round of December 29, 2026 · 42 of 42 agenda items discussed
 
-**The preliminary round is complete. All 42 proposals await validation.**
-The discussion produced 54 responses. Item 002 accounts for 13 partial
-responses on roles and safeguards. Each other item has one response.
-No one has been appointed, no public consultation has opened and neither
-instrument has been approved.
+**All 42 proposals await validation.** This page preserves the scope of the
+preliminary round reported in `0.5.2`. That round produced 54 responses,
+including 13 on item 002 and one on each other item. The
+[follow-up summary](../../docs/phase-0-5-b.md) accounts for later records.
+See the [review plan](REVIEW-PLAN.md#scope-of-a-possible-revision) for
+the remaining questions about authority and possible amendments.
 
 **The proposed course is to defer both approvals.** Each text needs its own
 consultation, independent human review, favorable scientific decision and

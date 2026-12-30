@@ -13,6 +13,7 @@ that lists everything stops being read.
 
 | Document | What it answers |
 |---|---|
+| [Phase 0.5-B impact summary](phase-0-5-b.md) | What did the follow-up discussion cover and how should readers interpret the counts? |
 | [Phase 0.5-A R2 audit](phase-0-5-a-r2.md) | Why are C3 and H3 ready for human deliberation, and which claims still need evidence? |
 | [Phase 0.4 consolidation, second revision](phase-0-4.md) | How did the editor address the five objections and which checks did the editor propose for R2? |
 | [First phase 0.5-A audit](phase-0-5-a.md) | Which checks passed on C2 and H2 and why did the pair return for revision? |

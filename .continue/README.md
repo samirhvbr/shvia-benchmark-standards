@@ -1,18 +1,25 @@
 # SHVIA Benchmark · Phase 0
 
-> **Status:** `ACTIVE` · December 29, 2026 · Repository `0.5.2`
+> **Status:** `ACTIVE` · December 30, 2026 UTC · Repository `0.5.3`
 
-**The preliminary round covered 42 of 42 items. Phase 0.5-B remains open.**
+**Phase 0.5-B remains open.** The preliminary round covered all 42 items.
+The [follow-up analysis](../docs/phase-0-5-b.md) covers 11 clarifications
+and six recommendations that still need independent evaluation.
 All proposals await validation. [Items 029 and 030](phase-0/DELIBERATION.md#approval-and-final-editions) propose deferring
 approval of the Constitution and Handbook until each meets its own
 requirements. Both drafts remain `PROPOSED` with no effective date.
 
-[All 42 proposals](phase-0/DELIBERATION.md) · [Outstanding work](phase-0/REVIEW-PLAN.md#05-b-human-deliberation) · [C12 records](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument)
+[Preliminary proposals](phase-0/DELIBERATION.md) · [Scope of a possible revision](phase-0/REVIEW-PLAN.md#scope-of-a-possible-revision) · [C12 records](phase-0/REVIEW-PLAN.md#c12-evidence-for-each-instrument)
 
-**Next step · D1.** Identify the external institution that could
-select the founding commission. Document the source, scope, duration and
-acceptance of its mandate, then verify independence and conflicts before
-appointments. No one has been appointed. Neither consultation has opened.
+**First priority · D1.** Establish who can verify the first mandates and
+who can hear a challenge to the body that nominates adjudicators. Document
+the source of authority before appointing the founding commission.
+No one has been appointed. Neither consultation has opened.
+
+**Scientific review.** Assess whether the proposed voting and repeat
+judgment rules would change how a study reaches a conclusion. The
+review plan identifies what to check before any change to C3 or H3.
+Phase 0.4 has not reopened.
 
 | Audited at [`0.4.0`](https://github.com/samirhvbr/shvia-benchmark-standards/tree/21421a6e169b48af5eb59091f24974029202771e) | R2 verdict |
 |---|---|
@@ -33,7 +40,7 @@ appointments. No one has been appointed. Neither consultation has opened.
 | 0.4 · Consolidation | Revised | [Decisions and checks](../docs/phase-0-4.md) · The first edition remains available at `0.2.0`. |
 | 0.5-A · First audit | Completed on C2 and H2 | [Return of the pair](../docs/phase-0-5-a.md) · The verdict applies only to `0.2.0`. |
 | 0.5-A · R2 | Completed on C3 and H3 | [Results and limits](../docs/phase-0-5-a-r2.md) · Three optional clarifications remain. |
-| **0.5-B · Human deliberation** | **Preliminary round complete** | [All 42 items](phase-0/DELIBERATION.md) have proposals. Confirmation of the private minutes, validation and formal action remain pending. |
+| **0.5-B · Human deliberation** | **Clarifications recorded** | [Assess the proposed scope](phase-0/REVIEW-PLAN.md#scope-of-a-possible-revision). Confirmation of the private minutes, independent evaluation and formal action remain pending. |
 
 ## What still needs evidence
 
